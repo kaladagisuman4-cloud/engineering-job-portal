@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - EngineerJobs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-wrapper">
+        <div class="auth-side">
+            <div class="auth-brand" onclick="location.href='index.html'">
+                <i class="fas fa-bolt"></i>
+                <span>EngineerJobs</span>
+            </div>
+            <div class="auth-visual">
+                <h2>Welcome back, Engineer! 👋</h2>
+                <p>Sign in to access your saved jobs, applications, and personalized recommendations.</p>
+                <div class="auth-features">
+                    <div class="af-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Access 12,500+ verified engineering jobs</span>
+                    </div>
+                    <div class="af-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>One-click applications to top companies</span>
+                    </div>
+                    <div class="af-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Free interview preparation resources</span>
+                    </div>
+                    <div class="af-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Track applications in real-time</span>
+                    </div>
+                </div>
+                <div class="auth-stats-row">
+                    <div>
+                        <strong>50K+</strong>
+                        <span>Engineers placed</span>
+                    </div>
+                    <div>
+                        <strong>3.2K+</strong>
+                        <span>Companies</span>
+                    </div>
+                    <div>
+                        <strong>40 LPA</strong>
+                        <span>Highest pkg</span>
+                    </div>
+                </div>
+            </div>
+            <div class="auth-bg-shapes">
+                <div class="abs-shape s1"></div>
+                <div class="abs-shape s2"></div>
+                <div class="abs-shape s3"></div>
+            </div>
+        </div>
+
+        <div class="auth-form-wrap">
+            <div class="auth-form-box">
+                <div class="auth-back" onclick="location.href='index.html'">
+                    <i class="fas fa-arrow-left"></i> Back to home
+                </div>
+
+                <div class="auth-tabs">
+                    <button class="atab active" onclick="switchTab('login', this)">Job) ">Sign In</button>
+                    <button class="atab" onclick="switchTab('signup', this)">Create Account</button>
+                </div>
+
+                <form class="auth-user-type">
+                    <span class="aul">I am a...</span>
+                    <div class="type-switcher">
+                        <label class="type-option active">
+                            <input type="radio" name="userType" value="jobseeker" checked>
+                            <i class="fas fa-user-graduate"></i>
+                            <span>Job Seeker</span>
+                        </label>
+                        <label class="type-option">
+                            <input type="radio" name="userType" value="employer">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Employer</span>
+                        </label>
+                    </div>
+                </form>
+
+                <form class="auth-form" id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="af-group">
+                        <label>Email Address</label>
+                        <div class="af-input-wrap">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" placeholder="you@college.edu" required>
+                        </div>
+                    </div>
+                    <div class="af-group">
+                        <label>Password</label>
+                        <div class="af-input-wrap">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="pwdField" placeholder="••••••••" required>
+                            <button type="button" class="toggle-pwd" onclick="togglePwd()">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="af-row between">
+                        <label class="remember">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" class="forgot">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="af-submit">
+                        <i class="fas fa-sign-in-alt"></i> Sign In
+                    </button>
+                </form>
+
+                <form class="auth-form signup-form" id="signupForm" style="display:none;" onsubmit="handleSignup(event)">
+                    <div class="af-row two">
+                        <div class="af-group">
+                            <label>Full Name</label>
+                            <div class="af-input-wrap">
+                                <i class="fas fa-user"></i>
+                                <input type="text" placeholder="Your name" required>
+                            </div>
+                        </div>
+                        <div class="af-group">
+                            <label>Email Address</label>
+                            <div class="af-input-wrap">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" placeholder="you@college.edu" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="af-group">
+                        <label>Password</label>
+                        <div class="af-input-wrap">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="signupPwd" placeholder="Create a strong password" required>
+                        </div>
+                    </div>
+                    <div class="af-group" id="collegeField">
+                        <label>College / University</label>
+                        <div class="af-input-wrap">
+                            <i class="fas fa-graduation-cap"></i>
+                            <input type="text" placeholder="e.g. IIT Bombay">
+                        </div>
+                    </div>
+                    <div class="af-group" id="gradField" style="display:none;">
+                        <label>Company Name</label>
+                        <div class="af-input-wrap">
+                            <i class="fas fa-building"></i>
+                            <input type="text" placeholder="Your company">
+                        </div>
+                    </div>
+                    <label class="remember terms">
+                        <input type="checkbox" required> I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                    <button type="submit" class="af-submit">
+                        <i class="fas fa-user-plus"></i> Create Account
+                    </button>
+                </form>
+
+                <div class="af-divider"><span>OR CONTINUE WITH</span></div>
+
+                <div class="af-socials">
+                    <button class="soc google" onclick="socialLogin('Google')">
+                        <svg width="18" height="18" viewBox="0 0 48 48">
+                            <path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12s5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4H24C15.983,4,8,11.958,8,22s7.958,18,18,18s18-7.958,18-18c0-1.31-.16-2.579-.438-3.792Z"/>
+                            <path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,13.396,22.914,8,24,8c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C17.983,4,12.286,7.406,8.212,12.988Z"/>
+                            <path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.306,44,24,44Z"/>
+                            <path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.002-0.001,0.003-0.002,0.004-0.003l6.19,5.238c0.089,0.081,0.174,0.174,0.259,0.264C39.339,35.694,46,27.915,46,22C46,20.69,45.881,19.407,45.664,18.156Z"/>
+                        </svg>
+                        Google
+                    </button>
+                    <button class="af-soc linkedin" onclick="socialLogin('LinkedIn')">
+                        <i class="fab fa-linkedin-in"></i> LinkedIn
+                    </button>
+                    <button class="af-soc github" onclick="socialLogin('GitHub')">
+                        <i class="fab fa-github"></i> GitHub
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        function switchTab(tab, btn) {
+            document.querySelectorAll('.atab').forEach(b => b.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            if (tab === 'login') {
+                document.getElementById('loginForm').style.display = 'block';
+                document.getElementById('signupForm').style.display = 'none';
+            } else {
+                document.getElementById('loginForm').style.display = 'none';
+                document.getElementById('signupForm').style.display = 'block';
+            }
+        }
+
+        document.querySelectorAll('input[name="userType"]').forEach(r => {
+            r.addEventListener('change', (e) => {
+                document.querySelectorAll('.type-option').forEach(t => t.classList.remove('active'));
+                e.target.closest('.type-option').classList.add('active');
+                const isEmp = e.target.value === 'employer';
+                document.getElementById('collegeField').style.display = isEmp ? 'none' : 'block';
+                document.getElementById('gradField').style.display = isEmp ? 'block' : 'none';
+            });
+        });
+
+        function togglePwd() {
+            const f = document.getElementById('pwdField');
+            f.type = f.type === 'password' ? 'text' : 'password';
+        }
+
+        function showAuthToast(msg) {
+            const ex = document.querySelector('.toast-notification'); if (ex) ex.remove();
+            const t = document.createElement('div');
+            t.className = 'toast-notification';
+            t.textContent = msg;
+            t.style.cssText = `position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(100px); background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; padding: 14px 28px; border-radius: 12px; font-weight: 600; font-size: 14px; box-shadow: 0 10px 40px rgba(99, 102, 241, 0.5); z-index: 9999; transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); max-width: 90%; text-align: center;`;
+            document.body.appendChild(t);
+            requestAnimationFrame(() => t.style.transform = 'translateX(-50%) translateY(0)');
+            setTimeout(() => { t.style.transform = 'translateX(-50%) translateY(100px)'; setTimeout(() => t.remove(), 400); }, 3000);
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            showAuthToast('🔐 Signing you in...');
+            setTimeout(() => {
+                showAuthToast('✅ Welcome back! Redirecting to jobs...');
+                setTimeout(() => location.href = 'jobs.html', 1500);
+            }, 1000);
+        }
+
+        function handleSignup(e) {
+            e.preventDefault();
+            showAuthToast('🎉 Creating your account...');
+            setTimeout(() => {
+                showAuthToast('✅ Account created! Redirecting...');
+                setTimeout(() => location.href = 'jobs.html', 1500);
+            }, 1000);
+        }
+
+        function socialLogin(provider) {
+            showAuthToast(`🔗 Connecting with ${provider}...`);
+            setTimeout(() => {
+                showAuthToast(`✅ Signed in with ${provider}!`);
+                setTimeout(() => location.href = 'jobs.html', 1500);
+            }, 1200);
+        }
+    </script>
+
+</body>
+</html>

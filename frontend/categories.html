@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Categories - EngineerJobs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <i class="fas fa-bolt"></i>
+                <span>EngineerJobs</span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="categories.html" class="active-nav">Categories</a>
+                <a href="companies.html">Companies</a>
+                <a href="about.html">About</a>
+                <a href="login.html" class="login-button">
+                    <i class="fas fa-user"></i> Login
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Job Categories</span>
+                </div>
+                <h1>Browse by <span class="gradient-text">Category</span></h1>
+                <p>Explore opportunities across every engineering domain and specialization</p>
+            </div>
+        </section>
+
+
+        <section class="cat-main-section">
+            <div class="container">
+
+                <div class="top-categories">
+                    <h2 class="section-title"><span class="title-bar"></span> Top Categories</h2>
+                    <div class="top-cat-grid">
+
+                        <a href="jobs.html" class="top-cat-card tcc-1">
+                            <div class="tcc-bg"></div>
+                            <div class="tcc-content">
+                                <div class="tcc-icon"><i class="fas fa-code"></i></div>
+                                <div>
+                                    <h3>Software Development</h3>
+                                    <p>Backend, Frontend, Full Stack, Mobile & more</p>
+                                    <div class="tcc-stats">
+                                        <span><strong>2,847</strong> Jobs</span>
+                                        <span><strong>456</strong> Companies</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tcc-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </a>
+
+                        <a href="jobs.html" class="top-cat-card tcc-2">
+                            <div class="tcc-bg"></div>
+                            <div class="tcc-content">
+                                <div class="tcc-icon"><i class="fas fa-brain"></i></div>
+                                <div>
+                                    <h3>Data Science & AI</h3>
+                                    <p>ML, Deep Learning, Data Analytics, NLP</p>
+                                    <div class="tcc-stats">
+                                        <span><strong>1,923</strong> Jobs</span>
+                                        <span><strong>312</strong> Companies</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tcc-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </a>
+
+                        <a href="jobs.html" class="top-cat-card tcc-3">
+                            <div class="tcc-bg"></div>
+                            <div class="tcc-content">
+                                <div class="tcc-icon"><i class="fas fa-cloud"></i></div>
+                                <div>
+                                    <h3>Cloud & DevOps</h3>
+                                    <p>AWS, Azure, GCP, SRE, CI/CD, Kubernetes</p>
+                                    <div class="tcc-stats">
+                                        <span><strong>1,108</strong> Jobs</span>
+                                        <span><strong>234</strong> Companies</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tcc-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </a>
+
+                        <a href="jobs.html" class="top-cat-card tcc-4">
+                            <div class="tcc-bg"></div>
+                            <div class="tcc-content">
+                                <div class="tcc-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div>
+                                    <h3>Cybersecurity</h3>
+                                    <p>AppSec, Network Sec, Pentesting, SOC</p>
+                                    <div class="tcc-stats">
+                                        <span><strong>876</strong> Jobs</span>
+                                        <span><strong>156</strong> Companies</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tcc-arrow"><i class="fas fa-arrow-right"></i></div>
+                        </a>
+                    </div>
+                </div>
+
+
+                <h2 class="section-title" style="margin-top:70px;"><span class="title-bar"></span> All Categories</h2>
+                <div class="all-categories-grid">
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon blue"><i class="fas fa-server"></i></div>
+                            <h3>Backend Development</h3>
+                            <span class="acc-count">1,452 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Design and build scalable server-side systems and APIs.</p>
+                            <div class="acc-tags">
+                                <span>Java</span><span>Python</span><span>Node.js</span><span>Go</span><span>Ruby on Rails</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon pink"><i class="fas fa-palette"></i></div>
+                            <h3>Frontend Development</h3>
+                            <span class="acc-count">985 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Craft beautiful, responsive user interfaces and web experiences.</p>
+                            <div class="acc-tags">
+                                <span>React</span><span>Angular</span><span>Vue.js</span><span>Next.js</span><span>TypeScript</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon green"><i class="fas fa-mobile-alt"></i></div>
+                            <h3>Mobile Development</h3>
+                            <span class="acc-count">674 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Build innovative native and cross-platform mobile apps.</p>
+                            <div class="acc-tags">
+                                <span>iOS</span><span>Android</span><span>Flutter</span><span>React Native</span><span>Kotlin</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon purple"><i class="fas fa-chart-line"></i></div>
+                            <h3>Data Engineering</h3>
+                            <span class="acc-count">523 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Architect data pipelines, warehouses and big data systems.</p>
+                            <div class="acc-tags">
+                                <span>Spark</span><span>Kafka</span><span>Airflow</span><span>Snowflake</span><span>BigQuery</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon orange"><i class="fas fa-robot"></i></div>
+                            <h3>Machine Learning</h3>
+                            <span class="acc-count">845 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Develop intelligent ML models and AI-powered products.</p>
+                            <div class="acc-tags">
+                                <span>TensorFlow</span><span>PyTorch</span><span>NLP</span><span>CV</span><span>MLOps</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon red"><i class="fas fa-database"></i></div>
+                            <h3>Database Administration</h3>
+                            <span class="acc-count">312 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Manage, optimize and secure enterprise database systems.</p>
+                            <div class="acc-tags">
+                                <span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>Redis</span><span>DynamoDB</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon cyan"><i class="fas fa-layer-group"></i></div>
+                            <h3>Full Stack Development</h3>
+                            <span class="acc-count">1,245 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>End-to-end development across frontend and backend stacks.</p>
+                            <div class="acc-tags">
+                                <span>MERN</span><span>MEAN</span><span>LAMP</span><span>Django</span><span>Rails</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon yellow"><i class="fas fa-microchip"></i></div>
+                            <h3>Embedded Systems</h3>
+                            <span class="acc-count">234 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Program microcontrollers, IoT devices and hardware systems.</p>
+                            <div class="acc-tags">
+                                <span>C/C++</span><span>Arduino</span><span>Raspberry Pi</span><span>IoT</span><span>FPGA</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon indigo"><i class="fas fa-cogs"></i></div>
+                            <h3>DevOps & SRE</h3>
+                            <span class="acc-count">789 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Automate infrastructure and ensure reliability at scale.</p>
+                            <div class="acc-tags">
+                                <span>Docker</span><span>K8s</span><span>Terraform</span><span>Jenkins</span><span>Ansible</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon teal"><i class="fas fa-lock"></i></div>
+                            <h3>Ethical Hacking</h3>
+                            <span class="acc-count">198 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Find vulnerabilities and protect critical systems from threats.</p>
+                            <div class="acc-tags">
+                                <span>PenTest</span><span>Bug Bounty</span><span>OSCP</span><span>CEH</span><span>Red Team</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon rose"><i class="fas fa-cube"></i></div>
+                            <h3>Game Development</h3>
+                            <span class="acc-count">167 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Build engaging games and immersive interactive experiences.</p>
+                            <div class="acc-tags">
+                                <span>Unity</span><span>Unreal</span><span>C#</span><span>C++</span><span>Godot</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="all-cat-card">
+                        <div class="acc-head">
+                            <div class="acc-icon lime"><i class="fas fa-wrench"></i></div>
+                            <h3>QA & Testing</h3>
+                            <span class="acc-count">567 Jobs</span>
+                        </div>
+                        <div class="acc-body">
+                            <p>Ensure software quality through automation and manual testing.</p>
+                            <div class="acc-tags">
+                                <span>Selenium</span><span>Cypress</span><span>JUnit</span><span>Jest</span><span>Postman</span>
+                            </div>
+                            <a href="jobs.html" class="acc-btn">Browse Jobs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="cat-stats-section" style="margin-top:80px;">
+                    <div class="cat-stats-card">
+                        <div>
+                            <h3>Ready to find your next opportunity?</h3>
+                            <p>Join 50,000+ engineers who found their dream job through EngineerJobs</p>
+                        </div>
+                        <div>
+                            <a href="jobs.html" class="btn-primary-lg" style="text-decoration:none; display:inline-flex;">
+                                <i class="fas fa-search"></i> Explore All Jobs
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>EngineerJobs</span>
+                    </div>
+                    <p>Empowering engineering students and graduates to find their dream careers.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="jobs.html">Internships</a></li>
+                        <li><a href="#">Career Resources</a></li>
+                        <li><a href="#">Interview Prep</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Hiring Solutions</a></li>
+                        <li><a href="login.html">Recruiter Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest jobs and career tips delivered to your inbox.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EngineerJobs. All rights reserved. Made with <i class="fas fa-heart"></i> for engineers.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngineerJobs - Find Your Dream Engineering Career</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <span>EngineerJobs</span>
+            </div>
+            <nav>
+                <a href="index.html" class="active-nav">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="companies.html">Companies</a>
+                <a href="about.html">About</a>
+                <a href="login.html" class="login-button">
+                    <i class="fas fa-user"></i> Login
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main id="home">
+
+        <section class="hero">
+            <div class="hero-bg">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-dot"></span>
+                    🚀 10,000+ New Jobs This Month
+                </div>
+
+                <h1 class="animate-slide-up">
+                    Launch Your <span class="gradient-text">Engineering Career</span>
+                    <br>With the Best Opportunities
+                </h1>
+
+                <p class="animate-slide-up-delay">
+                    Discover exclusive jobs, internships, and career opportunities designed for
+                    ambitious engineering students and fresh graduates.
+                </p>
+
+
+                <div class="search-box animate-slide-up-delay-2">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Job title, skill or company" id="searchKeyword">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="City, state or remote" id="searchLocation">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field dropdown">
+                        <i class="fas fa-briefcase"></i>
+                        <select id="searchType">
+                            <option value="">Job Type</option>
+                            <option value="fulltime">Full Time</option>
+                            <option value="internship">Internship</option>
+                            <option value="contract">Contract</option>
+                            <option value="parttime">Part Time</option>
+                        </select>
+                    </div>
+                    <button class="search-btn" onclick="searchJobs()">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+
+
+                <div class="popular animate-slide-up-delay-3">
+                    <span><i class="fas fa-fire"></i> Popular:</span>
+                    <div class="tags">
+                        <a href="#" onclick="setTag('Software Engineer')">Software Engineer</a>
+                        <a href="#" onclick="setTag('Python Developer')">Python Developer</a>
+                        <a href="#" onclick="setTag('Data Analyst')">Data Analyst</a>
+                        <a href="#" onclick="setTag('Frontend')">Frontend</a>
+                        <a href="#" onclick="setTag('ML Engineer')">ML Engineer</a>
+                        <a href="#" onclick="setTag('Internship')">Internship</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="stats-section">
+            <div class="container stats">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div>
+                        <h2 class="counter" data-target="12500">0</h2>
+                        <p>Active Jobs</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div>
+                        <h2 class="counter" data-target="3200">0</h2>
+                        <p>Top Companies</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <h2 class="counter" data-target="6800">0</h2>
+                        <p>Internships</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div>
+                        <h2 class="counter" data-target="18500">0</h2>
+                        <p>Students Hired</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="categories" class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Browse Categories</span>
+                    <h2>Explore <span class="gradient-text">Top Categories</span></h2>
+                    <p>Find your perfect role from our most popular engineering fields</p>
+                </div>
+
+                <div class="categories-grid">
+                    <div class="category-card" onclick="filterByCategory('Software Development')">
+                        <div class="cat-icon bg-1">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p class="job-count">2,847 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Data Science')">
+                        <div class="cat-icon bg-2">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Data Science & AI</h3>
+                        <p class="job-count">1,923 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Frontend')">
+                        <div class="cat-icon bg-3">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Frontend & Design</h3>
+                        <p class="job-count">1,456 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Cloud & DevOps')">
+                        <div class="cat-icon bg-4">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>Cloud & DevOps</h3>
+                        <p class="job-count">1,108 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Cybersecurity')">
+                        <div class="cat-icon bg-5">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Cybersecurity</h3>
+                        <p class="job-count">876 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Hardware')">
+                        <div class="cat-icon bg-6">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3>Hardware & Embedded</h3>
+                        <p class="job-count">654 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('Mechanical')">
+                        <div class="cat-icon bg-7">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Mechanical Engineering</h3>
+                        <p class="job-count">932 Jobs</p>
+                    </div>
+                    <div class="category-card" onclick="filterByCategory('All')">
+                        <div class="cat-icon bg-8">
+                            <i class="fas fa-th-large"></i>
+                        </div>
+                        <h3>View All Jobs</h3>
+                        <p class="job-count">12,500+ Jobs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="jobs" class="jobs-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Latest Opportunities</span>
+                    <h2>Featured <span class="gradient-text">Job Openings</span></h2>
+                    <p>Handpicked positions from top companies hiring right now</p>
+                </div>
+
+                <div class="filters-bar">
+                    <div class="filter-chips" id="filterChips">
+                        <button class="chip active" onclick="filterJobs('all', this)">All Jobs</button>
+                        <button class="chip" onclick="filterJobs('fulltime', this)">Full Time</button>
+                        <button class="chip" onclick="filterJobs('internship', this)">Internships</button>
+                        <button class="chip" onclick="filterJobs('remote', this)">Remote</button>
+                        <button class="chip" onclick="filterJobs('fresher', this)">Fresher Friendly</button>
+                    </div>
+                    <div class="sort-box">
+                        <i class="fas fa-sort-amount-down"></i>
+                        <select onchange="sortJobs(this.value)">
+                            <option value="newest">Newest First</option>
+                            <option value="salary-high">Salary: High to Low</option>
+                            <option value="salary-low">Salary: Low to High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="jobs-grid" id="jobsGrid">
+                </div>
+
+                <div class="view-more-container">
+                    <button class="btn-outline" onclick="loadMoreJobs()">
+                        <i class="fas fa-plus-circle"></i> View More Jobs
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="companies" class="companies-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Top Recruiters</span>
+                    <h2>Companies <span class="gradient-text">Hiring Now</span></h2>
+                    <p>Work with industry leaders and innovative startups</p>
+                </div>
+
+                <div class="companies-marquee">
+                    <div class="marquee-track">
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-google">G</div>
+                            <span>Google</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-microsoft">M</div>
+                            <span>Microsoft</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-amazon">A</div>
+                            <span>Amazon</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-meta">f</div>
+                            <span>Meta</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-apple"></div>
+                            <span>Apple</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-netflix">N</div>
+                            <span>Netflix</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-spotify">S</div>
+                            <span>Spotify</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-linkedin">in</div>
+                            <span>LinkedIn</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-uber">U</div>
+                            <span>Uber</span>
+                        </div>
+                        <div class="company-logo-card">
+                            <div class="logo-placeholder lp-zoom">Z</div>
+                            <span>Zoom</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-companies">
+                    <div class="featured-company-card">
+                        <div class="fc-header">
+                            <div class="fc-logo bg-1"><i class="fab fa-google"></i></div>
+                            <span class="fc-badge">Actively Hiring</span>
+                        </div>
+                        <h3>Google India</h3>
+                        <p class="fc-location"><i class="fas fa-map-marker-alt"></i> Bangalore, Mumbai, Hyderabad</p>
+                        <div class="fc-meta">
+                            <span><i class="fas fa-briefcase"></i> 142 Open Roles</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <button class="btn-sm-primary">View Jobs</button>
+                    </div>
+                    <div class="featured-company-card">
+                        <div class="fc-header">
+                            <div class="fc-logo bg-2"><i class="fab fa-microsoft"></i></div>
+                            <span class="fc-badge">Actively Hiring</span>
+                        </div>
+                        <h3>Microsoft</h3>
+                        <p class="fc-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Bangalore</p>
+                        <div class="fc-meta">
+                            <span><i class="fas fa-briefcase"></i> 98 Open Roles</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <button class="btn-sm-primary">View Jobs</button>
+                    </div>
+                    <div class="featured-company-card">
+                        <div class="fc-header">
+                            <div class="fc-logo bg-3"><i class="fab fa-amazon"></i></div>
+                            <span class="fc-badge hot">🔥 Hot</span>
+                        </div>
+                        <h3>Amazon Web Services</h3>
+                        <p class="fc-location"><i class="fas fa-map-marker-alt"></i> Chennai, Delhi NCR</p>
+                        <div class="fc-meta">
+                            <span><i class="fas fa-briefcase"></i> 256 Open Roles</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                        <button class="btn-sm-primary">View Jobs</button>
+                    </div>
+                    <div class="featured-company-card">
+                        <div class="fc-header">
+                            <div class="fc-logo bg-4"><i class="fab fa-swift"></i></div>
+                            <span class="fc-badge">Actively Hiring</span>
+                        </div>
+                        <h3>Swiggy</h3>
+                        <p class="fc-location"><i class="fas fa-map-marker-alt"></i> Bangalore, Remote</p>
+                        <div class="fc-meta">
+                            <span><i class="fas fa-briefcase"></i> 67 Open Roles</span>
+                            <span class="rating"><i class="fas fa-star"></i> 4.3</span>
+                        </div>
+                        <button class="btn-sm-primary">View Jobs</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="how-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Simple Process</span>
+                    <h2>Get Hired in <span class="gradient-text">3 Easy Steps</span></h2>
+                    <p>Our streamlined process helps you land your dream job faster</p>
+                </div>
+
+                <div class="how-steps">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Create Your Profile</h3>
+                        <p>Sign up and build a standout profile showcasing your skills, projects, and achievements.</p>
+                    </div>
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">
+                            <i class="fas fa-search-dollar"></i>
+                        </div>
+                        <h3>Apply to Jobs</h3>
+                        <p>Browse thousands of opportunities, use smart filters, and apply with one click.</p>
+                    </div>
+                    <div class="step-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">
+                            <i class="fas fa-party-horn"></i>
+                        </div>
+                        <h3>Get Hired</h3>
+                        <p>Ace interviews with our preparation resources and accept your dream offer!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Success Stories</span>
+                    <h2>Students Who <span class="gradient-text">Got Hired</span></h2>
+                    <p>Hear from engineers who launched their careers through EngineerJobs</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"EngineerJobs changed my life! I landed a 40 LPA package at a top tech company straight out of college. The interview prep resources were incredible."</p>
+                        <div class="testimonial-user">
+                            <div class="avatar av-1">RP</div>
+                            <div>
+                                <h4>Rohan Patel</h4>
+                                <span>SDE II at Amazon | IIT Bombay</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card featured-testimonial">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"As a tier-3 college student, I never thought I'd get into Google. EngineerJobs connected me with the right opportunities and my dream came true!"</p>
+                        <div class="testimonial-user">
+                            <div class="avatar av-2">AS</div>
+                            <div>
+                                <h4>Ananya Sharma</h4>
+                                <span>Software Engineer at Google | BITS Pilani</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"The internship I found here converted into a PPO. The platform filters are top-notch and help you find exactly what you're looking for."</p>
+                        <div class="testimonial-user">
+                            <div class="avatar av-3">VK</div>
+                            <div>
+                                <h4>Vikram Kumar</h4>
+                                <span>Data Scientist at Microsoft | IIIT Hyderabad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-section">
+            <div class="container cta-container">
+                <div class="cta-bg-decor"></div>
+                <div class="cta-content">
+                    <h2>Ready to Start Your <span class="gradient-text">Career Journey?</span></h2>
+                    <p>Join 50,000+ engineering students and graduates who found their dream job through EngineerJobs.</p>
+                    <div class="cta-buttons">
+                        <button class="btn-primary-lg">
+                            <i class="fas fa-rocket"></i> Get Started Free
+                        </button>
+                        <button class="btn-secondary-lg">
+                            <i class="fas fa-play-circle"></i> Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="cta-image">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>50K+</strong>
+                            <span>Jobs Found</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-briefcase"></i>
+                        <div>
+                            <strong>40 LPA</strong>
+                            <span>Highest Package</span>
+                        </div>
+                    </div>
+                    <div class="main-illustration">
+                        <div class="illustration-inner">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>EngineerJobs</span>
+                    </div>
+                    <p>Empowering engineering students and graduates to find their dream careers with the best opportunities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Internships</a></li>
+                        <li><a href="#">Career Resources</a></li>
+                        <li><a href="#">Interview Prep</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Hiring Solutions</a></li>
+                        <li><a href="#">Recruiter Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest jobs and career tips delivered to your inbox.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EngineerJobs. All rights reserved. Made with <i class="fas fa-heart"></i> for engineers.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

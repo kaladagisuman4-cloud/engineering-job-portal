@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Companies Hiring - EngineerJobs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <i class="fas fa-bolt"></i>
+                <span>EngineerJobs</span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="companies.html" class="active-nav">Companies</a>
+                <a href="about.html">About</a>
+                <a href="login.html" class="login-button">
+                    <i class="fas fa-user"></i> Login
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Companies</span>
+                </div>
+                <h1>Top <span class="gradient-text">3,200+ Companies</span> Hiring</h1>
+                <p>Discover industry leaders, innovative startups, and hidden gems actively recruiting engineers</p>
+
+                <div class="search-box page-search">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search company name..." id="compSearch">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field dropdown">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select id="compLocation">
+                            <option value="">All Locations</option>
+                            <option>Bangalore</option>
+                            <option>Hyderabad</option>
+                            <option>Mumbai</option>
+                            <option>Delhi NCR</option>
+                            <option>Chennai</option>
+                            <option>Pune</option>
+                            <option>Remote</option>
+                        </select>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field dropdown">
+                        <i class="fas fa-industry"></i>
+                        <select id="compIndustry">
+                            <option value="">All Industries</option>
+                            <option>Tech / SaaS</option>
+                            <option>E-commerce</option>
+                            <option>Fintech</option>
+                            <option>Healthcare</option>
+                            <option>EdTech</option>
+                            <option>Gaming</option>
+                        </select>
+                    </div>
+                    <button class="search-btn" onclick="searchCompanies()">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="companies-listing-section">
+            <div class="container">
+
+                <div class="comp-stats-bar">
+                    <div class="cs-item">
+                        <div class="cs-icon blue"><i class="fas fa-building"></i></div>
+                        <div>
+                            <h4>3,200+</h4>
+                            <p>Total Companies</p>
+                        </div>
+                    </div>
+                    <div class="cs-item">
+                        <div class="cs-icon green"><i class="fas fa-briefcase"></i></div>
+                        <div>
+                            <h4>12,500+</h4>
+                            <p>Open Positions</p>
+                        </div>
+                    </div>
+                    <div class="cs-item">
+                        <div class="cs-icon purple"><i class="fas fa-star"></i></div>
+                        <div>
+                            <h4>4.5/5</h4>
+                            <p>Avg. Rating</p>
+                        </div>
+                    </div>
+                    <div class="cs-item">
+                        <div class="cs-icon orange"><i class="fas fa-trophy"></i></div>
+                        <div>
+                            <h4>850+</h4>
+                            <p>Fortune 500</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="comp-filter-tabs">
+                    <button class="ctab active" onclick="filterCompanies('all', this)">All Companies</button>
+                    <button class="ctab" onclick="filterCompanies('faang', this)"><i class="fas fa-gem"></i> FAANG & MNC</button>
+                    <button class="ctab" onclick="filterCompanies('startup', this)"><i class="fas fa-rocket"></i> Startups</button>
+                    <button class="ctab" onclick="filterCompanies('unicorn', this)"><i class="fas fa-crown"></i> Unicorns</button>
+                    <button class="ctab" onclick="filterCompanies('hiring', this)"><i class="fas fa-fire"></i> Actively Hiring</button>
+                </div>
+
+
+                <h2 class="section-title" style="margin:50px 0 30px;"><span class="title-bar"></span> Featured Companies</h2>
+                <div class="featured-companies-big">
+
+                    <div class="fcb-card">
+                        <div class="fcb-banner banner-1">
+                            <span class="hiring-badge"><i class="fas fa-circle"></i> Actively Hiring</span>
+                        </div>
+                        <div class="fcb-content">
+                            <div class="fcb-logo bg-1"><i class="fab fa-google"></i></div>
+                            <div class="fcb-info">
+                                <h3>Google India</h3>
+                                <p class="fcb-ind"><i class="fas fa-industry"></i> Tech / SaaS &nbsp;•&nbsp; <i class="fas fa-users"></i> 10,000+ Employees</p>
+                                <div class="fcb-tags">
+                                    <span><i class="fas fa-map-marker-alt"></i> Bangalore, Mumbai, Hyderabad</span>
+                                    <span><i class="fas fa-star"></i> 4.8 Rating</span>
+                                    <span><i class="fas fa-calendar"></i> Since 1998</span>
+                                </div>
+                                <p class="fcb-desc">Google is a global technology leader specializing in internet-related services and products. From Search and AI to Cloud and Workspace, we build products used by billions.</p>
+                                <div class="fcb-stats">
+                                    <div><strong>142</strong><span>Open Roles</span></div>
+                                    <div><strong>40 LPA</strong><span>Avg. Salary</span></div>
+                                    <div><strong>92%</strong><span>CEO Approval</span></div>
+                                </div>
+                                <div class="fcb-actions">
+                                    <button class="btn-outline-sm" onclick="viewCompany(1)"><i class="fas fa-eye"></i> View Profile</button>
+                                    <a href="jobs.html" class="btn-primary-sm"><i class="fas fa-briefcase"></i> View 142 Jobs</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fcb-card">
+                        <div class="fcb-banner banner-2">
+                            <span class="hiring-badge hot"><i class="fas fa-fire"></i> 🔥 Hot Hiring</span>
+                        </div>
+                        <div class="fcb-content">
+                            <div class="fcb-logo bg-2"><i class="fab fa-microsoft"></i></div>
+                            <div class="fcb-info">
+                                <h3>Microsoft</h3>
+                                <p class="fcb-ind"><i class="fas fa-industry"></i> Tech / SaaS &nbsp;•&nbsp; <i class="fas fa-users"></i> 20,000+ Employees</p>
+                                <div class="fcb-tags">
+                                    <span><i class="fas fa-map-marker-alt"></i> Hyderabad, Bangalore</span>
+                                    <span><i class="fas fa-star"></i> 4.7 Rating</span>
+                                    <span><i class="fas fa-calendar"></i> Since 1975</span>
+                                </div>
+                                <p class="fcb-desc">Microsoft is the leading platform and productivity company for the mobile-first, cloud-first world. We empower every person and organization to achieve more.</p>
+                                <div class="fcb-stats">
+                                    <div><strong>98</strong><span>Open Roles</span></div>
+                                    <div><strong>35 LPA</strong><span>Avg. Salary</span></div>
+                                    <div><strong>95%</strong><span>CEO Approval</span></div>
+                                </div>
+                                <div class="fcb-actions">
+                                    <button class="btn-outline-sm" onclick="viewCompany(2)"><i class="fas fa-eye"></i> View Profile</button>
+                                    <a href="jobs.html" class="btn-primary-sm"><i class="fas fa-briefcase"></i> View 98 Jobs</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="fcb-card">
+                        <div class="fcb-banner banner-3">
+                            <span class="hiring-badge"><i class="fas fa-circle"></i> Actively Hiring</span>
+                        </div>
+                        <div class="fcb-content">
+                            <div class="fcb-logo bg-3"><i class="fab fa-amazon"></i></div>
+                            <div class="fcb-info">
+                                <h3>Amazon Web Services</h3>
+                                <p class="fcb-ind"><i class="fas fa-industry"></i> Cloud Computing &nbsp;•&nbsp; <i class="fas fa-users"></i> 15,000+ Employees</p>
+                                <div class="fcb-tags">
+                                    <span><i class="fas fa-map-marker-alt"></i> Chennai, Delhi NCR, Bangalore</span>
+                                    <span><i class="fas fa-star"></i> 4.5 Rating</span>
+                                    <span><i class="fas fa-calendar"></i> Since 2006</span>
+                                </div>
+                                <p class="fcb-desc">AWS is the world's most comprehensive and broadly adopted cloud platform, offering over 200 fully featured services from data centers globally.</p>
+                                <div class="fcb-stats">
+                                    <div><strong>256</strong><span>Open Roles</span></div>
+                                    <div><strong>38 LPA</strong><span>Avg. Salary</span></div>
+                                    <div><strong>89%</strong><span>CEO Approval</span></div>
+                                </div>
+                                <div class="fcb-actions">
+                                    <button class="btn-outline-sm" onclick="viewCompany(3)"><i class="fas fa-eye"></i> View Profile</button>
+                                    <a href="jobs.html" class="btn-primary-sm"><i class="fas fa-briefcase"></i> View 256 Jobs</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <h2 class="section-title" style="margin:70px 0 30px;"><span class="title-bar"></span> All Companies</h2>
+                <div class="companies-grid-page" id="allCompanies">
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-1"><i class="fab fa-meta"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Meta</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Mumbai, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.6</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 68 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-4"><i class="fab fa-swift"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Swiggy</h4>
+                                <span class="cg-status hot"><i class="fas fa-fire"></i> Hot</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Bangalore, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.3</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 67 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-2"><i class="fab fa-spotify"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Spotify</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Bangalore, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.6</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 45 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-7"><i class="fab fa-paypal"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>PayPal</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Chennai</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.4</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 89 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-3"><i class="fab fa-flipkart"></i>F</div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Flipkart</h4>
+                                <span class="cg-status hot"><i class="fas fa-fire"></i> 🔥 Hot</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Bangalore, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.2</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 156 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-5"><i class="fas fa-bolt"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Razorpay</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Bangalore, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.5</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 78 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-6"><i class="fas fa-utensils"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Zomato</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Gurugram</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.1</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 92 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-8"><i class="fas fa-cloud"></i></div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Salesforce</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Hyderabad, Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 61 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                    <div class="cg-card">
+                        <div class="cg-logo bg-1"><i class="fab fa-netflix"></i>N</div>
+                        <div class="cg-info">
+                            <div class="cg-top">
+                                <h4>Netflix</h4>
+                                <span class="cg-status hiring"><i class="fas fa-circle"></i> Hiring</span>
+                            </div>
+                            <p class="cg-loc"><i class="fas fa-map-marker-alt"></i> Remote</p>
+                            <div class="cg-meta">
+                                <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                                <span class="jobs-count"><i class="fas fa-briefcase"></i> 34 Jobs</span>
+                            </div>
+                        </div>
+                        <a href="jobs.html" class="cg-view">View</a>
+                    </div>
+
+                </div>
+
+                <div class="view-more-container">
+                    <button class="btn-outline"><i class="fas fa-plus-circle"></i> Load More Companies</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>EngineerJobs</span>
+                    </div>
+                    <p>Empowering engineering students and graduates to find their dream careers.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="jobs.html">Internships</a></li>
+                        <li><a href="#">Career Resources</a></li>
+                        <li><a href="#">Interview Prep</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Hiring Solutions</a></li>
+                        <li><a href="login.html">Recruiter Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest jobs and career tips delivered to your inbox.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EngineerJobs. All rights reserved. Made with <i class="fas fa-heart"></i> for engineers.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        function filterCompanies(type, btn) {
+            document.querySelectorAll('.ctab').forEach(b => b.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            const msg = type === 'all' ? 'Showing all companies' :
+                        type === 'faang' ? 'Showing FAANG & MNC companies' :
+                        type === 'startup' ? 'Showing startup companies' :
+                        type === 'unicorn' ? 'Showing unicorn companies 🦄' :
+                        'Showing companies actively hiring 🔥';
+            showCompToast(msg);
+        }
+        function searchCompanies() { showCompToast('🔍 Searching companies...'); }
+        function viewCompany(id) { showCompToast(`📋 Opening company #${id} profile...`); }
+        function showCompToast(msg) {
+            const ex = document.querySelector('.toast-notification'); if (ex) ex.remove();
+            const t = document.createElement('div');
+            t.className = 'toast-notification';
+            t.textContent = msg;
+            t.style.cssText = `position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(100px); background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; padding: 14px 28px; border-radius: 12px; font-weight: 600; font-size: 14px; box-shadow: 0 10px 40px rgba(99, 102, 241, 0.5); z-index: 9999; transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); max-width: 90%; text-align: center;`;
+            document.body.appendChild(t);
+            requestAnimationFrame(() => t.style.transform = 'translateX(-50%) translateY(0)');
+            setTimeout(() => { t.style.transform = 'translateX(-50%) translateY(100px)'; setTimeout(() => t.remove(), 400); }, 2500);
+        }
+    </script>
+</body>
+</html>

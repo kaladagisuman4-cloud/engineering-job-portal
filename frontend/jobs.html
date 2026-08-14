@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Jobs - EngineerJobs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <i class="fas fa-bolt"></i>
+                <span>EngineerJobs</span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="jobs.html" class="active-nav">Jobs</a>
+                <a href="categories.html">Categories</a>
+                <a href="companies.html">Companies</a>
+                <a href="about.html">About</a>
+                <a href="login.html" class="login-button">
+                    <i class="fas fa-user"></i> Login
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>All Jobs</span>
+                </div>
+                <h1>Explore <span class="gradient-text">12,500+ Jobs</span></h1>
+                <p>Find your perfect opportunity from thousands of openings at top engineering companies</p>
+
+                <div class="search-box page-search">
+                    <div class="search-field">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Job title, skill or company" id="searchKeyword">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="City, state or remote" id="searchLocation">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="search-field dropdown">
+                        <i class="fas fa-briefcase"></i>
+                        <select id="searchType">
+                            <option value="">Job Type</option>
+                            <option value="fulltime">Full Time</option>
+                            <option value="internship">Internship</option>
+                            <option value="contract">Contract</option>
+                            <option value="parttime">Part Time</option>
+                        </select>
+                    </div>
+                    <button class="search-btn" onclick="runSearch()">
+                        <i class="fas fa-search"></i> Search Jobs
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="job-listing-section">
+            <div class="container listing-layout">
+                <aside class="filter-sidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-filter"></i> Filters</h3>
+                        <button class="clear-filters" onclick="clearAllFilters()">Clear All</button>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Job Category</h4>
+                        <label class="check-item">
+                            <input type="checkbox" class="cat-filter" value="Software Development" onchange="applyFilters()">
+                            <span>Software Development</span>
+                            <span class="count">(2,847)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="cat-filter" value="Data Science" onchange="applyFilters()">
+                            <span>Data Science & AI</span>
+                            <span class="count">(1,923)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="cat-filter" value="Frontend" onchange="applyFilters()">
+                            <span>Frontend & Design</span>
+                            <span class="count">(1,456)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="cat-filter" value="DevOps" onchange="applyFilters()">
+                            <span>Cloud & DevOps</span>
+                            <span class="count">(1,108)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="cat-filter" value="Cybersecurity" onchange="applyFilters()">
+                            <span>Cybersecurity</span>
+                            <span class="count">(876)</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Experience Level</h4>
+                        <label class="check-item">
+                            <input type="checkbox" class="exp-filter" value="fresher" onchange="applyFilters()">
+                            <span>Fresher (0-1 yrs)</span>
+                            <span class="count">(3,250)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="exp-filter" value="mid" onchange="applyFilters()">
+                            <span>Mid Level (1-4 yrs)</span>
+                            <span class="count">(5,420)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="exp-filter" value="senior" onchange="applyFilters()">
+                            <span>Senior (4+ yrs)</span>
+                            <span class="count">(3,830)</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Job Type</h4>
+                        <label class="check-item">
+                            <input type="checkbox" class="type-filter" value="fulltime" onchange="applyFilters()">
+                            <span>Full Time</span>
+                            <span class="count">(8,420)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="type-filter" value="internship" onchange="applyFilters()">
+                            <span>Internship</span>
+                            <span class="count">(2,680)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="type-filter" value="remote" onchange="applyFilters()">
+                            <span>Remote</span>
+                            <span class="count">(1,400)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="type-filter" value="hybrid" onchange="applyFilters()">
+                            <span>Hybrid</span>
+                            <span class="count">(2,100)</span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Salary Range</h4>
+                        <div class="salary-range">
+                            <div class="range-inputs">
+                                <div>
+                                    <label>Min (LPA)</label>
+                                    <input type="number" id="minSal" placeholder="0" onchange="applyFilters()">
+                                </div>
+                                <div>
+                                    <label>Max (LPA)</label>
+                                    <input type="number" id="maxSal" placeholder="80" onchange="applyFilters()">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Location</h4>
+                        <label class="check-item">
+                            <input type="checkbox" class="loc-filter" value="Bangalore" onchange="applyFilters()">
+                            <span>Bangalore</span>
+                            <span class="count">(3,250)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="loc-filter" value="Hyderabad" onchange="applyFilters()">
+                            <span>Hyderabad</span>
+                            <span class="count">(2,180)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="loc-filter" value="Remote" onchange="applyFilters()">
+                            <span>Remote</span>
+                            <span class="count">(1,400)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="loc-filter" value="Mumbai" onchange="applyFilters()">
+                            <span>Mumbai</span>
+                            <span class="count">(1,850)</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox" class="loc-filter" value="Delhi" onchange="applyFilters()">
+                            <span>Delhi NCR</span>
+                            <span class="count">(1,620)</span>
+                        </label>
+                    </div>
+                </aside>
+
+
+                <div class="jobs-content">
+                    <div class="listing-header">
+                        <div>
+                            <h3 id="resultsCount">Showing 0 jobs</h3>
+                            <p class="sub">Updated 2 hours ago</p>
+                        </div>
+                        <div class="sort-box">
+                            <i class="fas fa-sort-amount-down"></i>
+                            <select onchange="sortListing(this.value)">
+                                <option value="relevance">Most Relevant</option>
+                                <option value="newest">Newest First</option>
+                                <option value="salary-high">Salary: High to Low</option>
+                                <option value="salary-low">Salary: Low to High</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="active-filters" id="activeFilters"></div>
+
+                    <div class="jobs-list" id="jobsList"></div>
+
+                    <div class="pagination">
+                        <button class="page-btn" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">4</button>
+                        <button class="page-btn">5</button>
+                        <span class="page-dots">...</span>
+                        <button class="page-btn">125</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>EngineerJobs</span>
+                    </div>
+                    <p>Empowering engineering students and graduates to find their dream careers with the best opportunities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="jobs.html">Internships</a></li>
+                        <li><a href="#">Career Resources</a></li>
+                        <li><a href="#">Interview Prep</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Browse Candidates</a></li>
+                        <li><a href="#">Pricing Plans</a></li>
+                        <li><a href="#">Hiring Solutions</a></li>
+                        <li><a href="login.html">Recruiter Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest jobs and career tips delivered to your inbox.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EngineerJobs. All rights reserved. Made with <i class="fas fa-heart"></i> for engineers.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+    <script>
+        let currentListSort = 'relevance';
+        let savedSet = new Set(JSON.parse(localStorage.getItem('engineerJobs_saved') || '[]'));
+
+        function renderList(jobs) {
+            const list = document.getElementById('jobsList');
+            const count = document.getElementById('resultsCount');
+            count.textContent = `Showing ${jobs.length} of 12,500+ jobs`;
+            if (jobs.length === 0) {
+                list.innerHTML = `<div class="no-jobs">
+                    <i class="fas fa-search"></i>
+                    <h3>No jobs match your filters</h3>
+                    <p>Try clearing some filters or broadening your search</p>
+                    <button class="btn-outline" onclick="clearAllFilters()">Clear Filters</button>
+                </div>`;
+                return;
+            }
+            list.innerHTML = jobs.map(job => `
+                <div class="job-list-card ${job.featured ? 'job-featured' : ''}">
+                    ${job.featured ? '<span class="featured-tag">⭐ Featured</span>' : ''}
+                    <div class="jlc-main">
+                        <div class="company-logo" style="background: ${job.logoBg}; min-width:56px;">${job.logo}</div>
+                        <div class="jlc-info">
+                            <div class="jlc-top">
+                                <h3 onclick="viewJobDetail(${job.id})">${job.title}</h3>
+                                <button class="btn-save-list ${savedSet.has(job.id) ? 'saved' : ''}" onclick="toggleSaveList(${job.id}, this)">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                            <div class="jlc-company">
+                                <span class="comp-name"><i class="fas fa-building"></i> ${job.company}</span>
+                                <span class="loc"><i class="fas fa-map-marker-alt"></i> ${job.location}</span>
+                                <span class="time"><i class="fas fa-clock"></i> ${job.posted}</span>
+                            </div>
+                            <div class="jlc-tags">
+                                <span class="pill pill-type">${job.type === 'fulltime' ? 'Full Time' : job.type === 'internship' ? 'Internship' : 'Contract'}</span>
+                                ${job.remote ? '<span class="pill pill-remote"><i class="fas fa-home"></i> Remote</span>' : ''}
+                                ${job.fresher ? '<span class="pill pill-fresh"><i class="fas fa-star"></i> Fresher</span>' : ''}
+                                <span class="pill pill-exp"><i class="fas fa-user-tie"></i> ${job.experience}</span>
+                                ${job.tags.slice(0,3).map(t => `<span class="pill pill-skill">${t}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="jlc-right">
+                        <div class="salary-box">
+                            <span class="sal-lbl">Salary</span>
+                            <span class="sal-val">${job.salary}</span>
+                        </div>
+                        <button class="apply-btn-big" onclick="applyJobList(${job.id})">
+                            <i class="fas fa-paper-plane"></i> Apply Now
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function applyFilters() {
+            let result = [...allJobs];
+            const activeFilters = [];
+
+            const cats = [...document.querySelectorAll('.cat-filter:checked')].map(c => c.value);
+            if (cats.length) { result = result.filter(j => cats.includes(j.cat)); cats.forEach(c => activeFilters.push({label:c, type:'cat', val:c})); }
+
+            const exps = [...document.querySelectorAll('.exp-filter:checked')].map(c => c.value);
+            if (exps.length) { result = result.filter(j => exps.includes(j.exp)); exps.forEach(c => activeFilters.push({label:c[0].toUpperCase()+c.slice(1), type:'exp', val:c})); }
+
+            const types = [...document.querySelectorAll('.type-filter:checked')].map(c => c.value);
+            if (types.length) {
+                result = result.filter(j => {
+                    if (types.includes('remote') && j.remote) return true;
+                    if (types.includes(j.type)) return true;
+                    return false;
+                });
+                types.forEach(c => activeFilters.push({label:c[0].toUpperCase()+c.slice(1), type:'type', val:c}));
+            }
+
+            const locs = [...document.querySelectorAll('.loc-filter:checked')].map(c => c.value);
+            if (locs.length) { result = result.filter(j => locs.includes(j.loc)); locs.forEach(c => activeFilters.push({label:c, type:'loc', val:c})); }
+
+            const minSal = parseFloat(document.getElementById('minSal')?.value);
+            const maxSal = parseFloat(document.getElementById('maxSal')?.value);
+            if (minSal) { result = result.filter(j => j.salaryNum >= minSal); activeFilters.push({label:`Min ${minSal} LPA`, type:'salMin'}); }
+            if (maxSal) { result = result.filter(j => j.salaryNum <= maxSal); activeFilters.push({label:`Max ${maxSal} LPA`, type:'salMax'}); }
+
+            if (currentListSort === 'newest') { /* keep as is */ }
+            else if (currentListSort === 'salary-high') { result.sort((a,b) => b.salaryNum - a.salaryNum); }
+            else if (currentListSort === 'salary-low') { result.sort((a,b) => a.salaryNum - b.salaryNum); }
+
+            renderActiveFilters(activeFilters);
+            renderList(result);
+        }
+
+        function renderActiveFilters(filters) {
+            const box = document.getElementById('activeFilters');
+            if (filters.length === 0) { box.innerHTML = ''; return; }
+            box.innerHTML = filters.map(f => `
+                <span class="active-chip">
+                    ${f.label}
+                    <button onclick="removeFilter('${f.type}','${f.val}')"><i class="fas fa-times"></i></button>
+                </span>
+            `).join('');
+        }
+
+        function removeFilter(type, val) {
+            if (type === 'cat') { document.querySelector(`.cat-filter[value="${val}"]`).checked = false; }
+            else if (type === 'exp') { document.querySelector(`.exp-filter[value="${val}"]`).checked = false; }
+            else if (type === 'type') { document.querySelector(`.type-filter[value="${val}"]`).checked = false; }
+            else if (type === 'loc') { document.querySelector(`.loc-filter[value="${val}"]`).checked = false; }
+            else if (type === 'salMin') { document.getElementById('minSal').value = ''; }
+            else if (type === 'salMax') { document.getElementById('maxSal').value = ''; }
+            applyFilters();
+        }
+
+        function clearAllFilters() {
+            document.querySelectorAll('.cat-filter, .exp-filter, .type-filter, .loc-filter').forEach(c => c.checked = false);
+            document.getElementById('minSal').value = '';
+            document.getElementById('maxSal').value = '';
+            document.getElementById('searchKeyword').value = '';
+            document.getElementById('searchLocation').value = '';
+            document.getElementById('searchType').value = '';
+            applyFilters();
+        }
+
+        function sortListing(val) {
+            currentListSort = val;
+            applyFilters();
+        }
+
+        function runSearch() {
+            const kw = document.getElementById('searchKeyword')?.value?.toLowerCase() || '';
+            const loc = document.getElementById('searchLocation')?.value?.toLowerCase() || '';
+            const jt = document.getElementById('searchType')?.value || '';
+            let result = [...allJobs];
+            if (kw) result = result.filter(j => j.title.toLowerCase().includes(kw) || j.company.toLowerCase().includes(kw) || j.tags.some(t => t.toLowerCase().includes(kw)));
+            if (loc) result = result.filter(j => j.location.toLowerCase().includes(loc));
+            if (jt) result = result.filter(j => j.type === jt);
+            renderList(result);
+            const cnt = document.getElementById('resultsCount');
+            cnt.textContent = `Found ${result.length} job${result.length!==1?'s':''} matching your search`;
+        }
+
+        function toggleSaveList(id, btn) {
+            if (savedSet.has(id)) { savedSet.delete(id); btn.classList.remove('saved'); }
+            else { savedSet.add(id); btn.classList.add('saved'); }
+            localStorage.setItem('engineerJobs_saved', JSON.stringify([...savedSet]));
+            showListToast(savedSet.has(id) ? 'Job saved!' : 'Job removed');
+        }
+
+        function applyJobList(id) {
+            const job = allJobs.find(j => j.id === id);
+            showListToast(`🎉 Applying to ${job?.title}...`);
+            setTimeout(() => showListToast('✅ Application submitted!'), 1500);
+        }
+
+        function viewJobDetail(id) {
+            const job = allJobs.find(j => j.id === id);
+            showListToast(`Opening ${job?.title} details...`);
+        }
+
+        function showListToast(msg) {
+            const existing = document.querySelector('.toast-notification');
+            if (existing) existing.remove();
+            const toast = document.createElement('div');
+            toast.className = 'toast-notification';
+            toast.textContent = msg;
+            toast.style.cssText = `
+                position: fixed; bottom: 30px; left: 50%;
+                transform: translateX(-50%) translateY(100px);
+                background: linear-gradient(135deg, #6366f1, #8b5cf6);
+                color: white; padding: 14px 28px; border-radius: 12px;
+                font-weight: 600; font-size: 14px;
+                box-shadow: 0 10px 40px rgba(99, 102, 241, 0.5);
+                z-index: 9999; transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                max-width: 90%; text-align: center;
+            `;
+            document.body.appendChild(toast);
+            requestAnimationFrame(() => toast.style.transform = 'translateX(-50%) translateY(0)');
+            setTimeout(() => { toast.style.transform = 'translateX(-50%) translateY(100px)'; setTimeout(() => toast.remove(), 400); }, 3000);
+        }
+
+        document.querySelectorAll('.search-box input').forEach(i => {
+            i.addEventListener('keypress', e => { if (e.key === 'Enter') runSearch(); });
+        });
+
+        loadJobs()
+            .then(() => applyFilters())
+            .catch(() => showListToast('Could not load jobs. Start the backend: cd backend && npm start'));
+    </script>
+</body>
+</html>
