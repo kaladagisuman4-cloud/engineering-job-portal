@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Now - EngineerJobs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+
+            font-family: Inter, sans-serif;
+
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at 10% 10%,
+                    rgba(79,70,229,.25),
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 90% 90%,
+                    rgba(124,58,237,.22),
+                    transparent 35%
+                ),
+                linear-gradient(
+                    135deg,
+                    #070b18,
+                    #0f172a,
+                    #11152b
+                );
+
+            color: white;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 30px 20px;
+
+        }
+
+
+        /* MAIN CARD */
+
+        .container {
+
+            width: 100%;
+
+            max-width: 620px;
+
+            background: rgba(15,23,42,.90);
+
+            padding: 35px;
+
+            border-radius: 22px;
+
+            border: 1px solid rgba(148,163,184,.15);
+
+            box-shadow:
+                0 25px 70px rgba(0,0,0,.45);
+
+            backdrop-filter: blur(15px);
+
+        }
+
+
+        /* HEADER */
+
+        .header {
+
+            text-align: center;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .header-icon {
+
+            width: 60px;
+
+            height: 60px;
+
+            margin: 0 auto 15px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 16px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            box-shadow:
+                0 10px 30px rgba(79,70,229,.30);
+
+        }
+
+
+        .header-icon i {
+
+            font-size: 27px;
+
+        }
+
+
+        h1 {
+
+            font-size: 30px;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .gradient-text {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #60a5fa,
+                    #818cf8,
+                    #c084fc
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .subtitle {
+
+            color: #94a3b8;
+
+            font-size: 13px;
+
+        }
+
+
+        /* JOB INFORMATION */
+
+        .job-info {
+
+            background: #020617;
+
+            padding: 20px;
+
+            border-radius: 14px;
+
+            margin-bottom: 25px;
+
+            border: 1px solid #1e293b;
+
+        }
+
+
+        .job-info h2 {
+
+            color: #a5b4fc;
+
+            font-size: 20px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .job-info p {
+
+            color: #cbd5e1;
+
+            margin: 8px 0;
+
+            font-size: 13px;
+
+        }
+
+
+        .job-info i {
+
+            color: #818cf8;
+
+            width: 20px;
+
+        }
+
+
+        /* FORM */
+
+        .form-group {
+
+            margin-bottom: 18px;
+
+        }
+
+
+        label {
+
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #cbd5e1;
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+        }
+
+
+        input {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border-radius: 10px;
+
+            border: 1px solid #334155;
+
+            background: #020617;
+
+            color: white;
+
+            outline: none;
+
+            font-family: inherit;
+
+            transition: .2s;
+
+        }
+
+
+        input:focus {
+
+            border-color: #6366f1;
+
+            box-shadow:
+                0 0 0 3px rgba(99,102,241,.10);
+
+        }
+
+
+        input::placeholder {
+
+            color: #64748b;
+
+        }
+
+
+        /* APPLY BUTTON */
+
+        button {
+
+            width: 100%;
+
+            padding: 15px;
+
+            margin-top: 5px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: .25s;
+
+        }
+
+
+        button:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 12px 30px rgba(79,70,229,.35);
+
+        }
+
+
+        button:disabled {
+
+            opacity: .6;
+
+            cursor: not-allowed;
+
+            transform: none;
+
+        }
+
+
+        /* ERROR MESSAGE ONLY */
+
+        #message {
+
+            text-align: center;
+
+            margin-top: 15px;
+
+            padding: 12px;
+
+            border-radius: 9px;
+
+            display: none;
+
+            font-size: 13px;
+
+        }
+
+
+        .error {
+
+            display: block !important;
+
+            background: rgba(127,29,29,.30);
+
+            border: 1px solid rgba(248,113,113,.25);
+
+            color: #fecaca;
+
+        }
+
+
+        /* BACK BUTTON */
+
+        .back {
+
+            display: block;
+
+            text-align: center;
+
+            margin-top: 22px;
+
+            color: #a5b4fc;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+        }
+
+
+        .back:hover {
+
+            color: white;
+
+        }
+
+
+        /* SECURITY TEXT */
+
+        .secure {
+
+            text-align: center;
+
+            margin-top: 20px;
+
+            color: #475569;
+
+            font-size: 10px;
+
+        }
+
+
+        .secure i {
+
+            color: #818cf8;
+
+        }
+
+
+        /* MOBILE */
+
+        @media(max-width:600px) {
+
+            .container {
+
+                padding: 25px 20px;
+
+            }
+
+            h1 {
+
+                font-size: 25px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <div class="header-icon">
+
+            <i class="fas fa-paper-plane"></i>
+
+        </div>
+
+        <h1>
+
+            Apply for
+
+            <span class="gradient-text">
+
+                Job
+
+            </span>
+
+        </h1>
+
+        <p class="subtitle">
+
+            Submit your application to EngineerJobs
+
+        </p>
+
+    </div>
+
+
+    <!-- JOB DETAILS -->
+
+    <div class="job-info">
+
+        <h2 id="jobTitle">
+
+            Loading job...
+
+        </h2>
+
+
+        <p>
+
+            <i class="fas fa-building"></i>
+
+            <strong>Company:</strong>
+
+            <span id="company">
+
+                Loading...
+
+            </span>
+
+        </p>
+
+
+        <p>
+
+            <i class="fas fa-location-dot"></i>
+
+            <strong>Location:</strong>
+
+            <span id="location">
+
+                Loading...
+
+            </span>
+
+        </p>
+
+    </div>
+
+
+    <!-- APPLICATION FORM -->
+
+    <form id="applicationForm">
+
+
+        <div class="form-group">
+
+            <label for="name">
+
+                Full Name
+
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="email">
+
+                Email Address
+
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="phone">
+
+                Phone Number
+
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required
+            >
+
+        </div>
+
+
+        <button
+            type="submit"
+            id="applyButton"
+        >
+
+            <i class="fas fa-paper-plane"></i>
+
+            Submit Application
+
+        </button>
+
+
+    </form>
+
+
+    <!-- ERROR MESSAGE -->
+
+    <div id="message"></div>
+
+
+    <!-- BACK -->
+
+    <a
+        href="jobs.html"
+        class="back"
+    >
+
+        <i class="fas fa-arrow-left"></i>
+
+        Back to Jobs
+
+    </a>
+
+
+    <div class="secure">
+
+        <i class="fas fa-lock"></i>
+
+        Your application information is securely submitted.
+
+    </div>
+
+
+</div>
+
+
+<script>
+
+
+// ============================================
+// BACKEND URL
+// ============================================
+
+const API_URL = "http://localhost:5000";
+
+
+// ============================================
+// GET JOB ID
+// ============================================
+
+const urlParams =
+    new URLSearchParams(
+        window.location.search
+    );
+
+
+const jobId =
+    urlParams.get("jobId");
+
+
+// ============================================
+// LOAD JOB DETAILS
+// ============================================
+
+async function loadJob() {
+
+    if (!jobId) {
+
+        document.getElementById(
+            "jobTitle"
+        ).textContent =
+            "No job selected";
+
+        return;
+
+    }
+
+
+    try {
+
+        const response =
+            await fetch(
+                `${API_URL}/api/jobs/${jobId}`
+            );
+
+
+        const job =
+            await response.json();
+
+
+        if (!response.ok) {
+
+            throw new Error(
+                job.message ||
+                "Job not found"
+            );
+
+        }
+
+
+        document.getElementById(
+            "jobTitle"
+        ).textContent =
+            job.title ||
+            "Job";
+
+
+        document.getElementById(
+            "company"
+        ).textContent =
+            job.company ||
+            "Company";
+
+
+        document.getElementById(
+            "location"
+        ).textContent =
+            job.location ||
+            "India";
+
+
+    }
+
+    catch (error) {
+
+        console.error(error);
+
+
+        document.getElementById(
+            "jobTitle"
+        ).textContent =
+            "Unable to load job";
+
+    }
+
+}
+
+
+// ============================================
+// SUBMIT APPLICATION
+// ============================================
+
+document
+    .getElementById("applicationForm")
+    .addEventListener(
+        "submit",
+        async function(event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document
+                    .getElementById("name")
+                    .value
+                    .trim();
+
+
+            const email =
+                document
+                    .getElementById("email")
+                    .value
+                    .trim();
+
+
+            const phone =
+                document
+                    .getElementById("phone")
+                    .value
+                    .trim();
+
+
+            const message =
+                document.getElementById(
+                    "message"
+                );
+
+
+            const button =
+                document.getElementById(
+                    "applyButton"
+                );
+
+
+            // ============================
+            // CHECK JOB
+            // ============================
+
+            if (!jobId) {
+
+                message.textContent =
+                    "Please select a job first.";
+
+                message.className =
+                    "error";
+
+                return;
+
+            }
+
+
+            // ============================
+            // DISABLE BUTTON
+            // ============================
+
+            button.disabled = true;
+
+            button.innerHTML = `
+
+                <i class="fas fa-spinner fa-spin"></i>
+
+                Submitting Application...
+
+            `;
+
+
+            try {
+
+
+                /*
+                    DEMO USER ID
+
+                    Later we can connect
+                    this with login.
+                */
+
+                const userId = 1;
+
+
+                // ============================
+                // SEND TO BACKEND
+                // ============================
+
+                const response =
+                    await fetch(
+                        `${API_URL}/api/applications`,
+                        {
+
+                            method: "POST",
+
+                            headers: {
+
+                                "Content-Type":
+                                    "application/json"
+
+                            },
+
+                            body:
+                                JSON.stringify({
+
+                                    user_id:
+                                        userId,
+
+                                    job_id:
+                                        Number(jobId),
+
+                                    name:
+                                        name,
+
+                                    email:
+                                        email,
+
+                                    phone:
+                                        phone
+
+                                })
+
+                        }
+                    );
+
+
+                const data =
+                    await response.json();
+
+
+                // ============================
+                // CHECK RESPONSE
+                // ============================
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        data.message ||
+                        "Application failed"
+                    );
+
+                }
+
+
+                // ============================
+                // GO TO SUCCESS PAGE
+                // ============================
+
+                window.location.href =
+                    `application-success.html?applicationId=${data.applicationId}`;
+
+            }
+
+
+            catch (error) {
+
+                console.error(
+                    "APPLICATION ERROR:",
+                    error
+                );
+
+
+                message.textContent =
+                    "❌ " + error.message;
+
+
+                message.className =
+                    "error";
+
+
+                // Enable button again
+
+                button.disabled = false;
+
+
+                button.innerHTML = `
+
+                    <i class="fas fa-paper-plane"></i>
+
+                    Submit Application
+
+                `;
+
+            }
+
+        }
+    );
+
+
+// ============================================
+// START
+// ============================================
+
+loadJob();
+
+</script>
+
+
+</body>
+
+</html>

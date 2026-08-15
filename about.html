@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About - EngineerJobs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        /* =========================
+           BODY
+        ========================= */
+
+        body {
+
+            font-family: "Inter", sans-serif;
+
+            color: #e2e8f0;
+
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at 10% 10%,
+                    rgba(79, 70, 229, 0.20),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 90% 80%,
+                    rgba(124, 58, 237, 0.18),
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #070b18,
+                    #0f172a 55%,
+                    #11152b
+                );
+
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        .navbar {
+
+            height: 70px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            padding: 0 5%;
+
+            background:
+                rgba(7, 11, 24, 0.82);
+
+            border-bottom:
+                1px solid
+                rgba(148, 163, 184, 0.08);
+
+            backdrop-filter: blur(18px);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 100;
+
+        }
+
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 9px;
+
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 20px;
+
+            font-weight: 800;
+
+        }
+
+
+        .logo-icon {
+
+            width: 34px;
+
+            height: 34px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 9px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #8b5cf6
+                );
+
+            box-shadow:
+                0 7px 20px
+                rgba(79, 70, 229, 0.28);
+
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 27px;
+
+        }
+
+
+        .nav-links a {
+
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            font-weight: 500;
+
+            transition: 0.25s;
+
+        }
+
+
+        .nav-links a:hover,
+
+        .nav-links a.active {
+
+            color: #a5b4fc;
+
+        }
+
+
+        .login-btn {
+
+            padding: 9px 16px;
+
+            border-radius: 8px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                ) !important;
+
+            color: white !important;
+
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+            padding: 70px 25px 55px;
+
+            text-align: center;
+
+        }
+
+
+        .hero-badge {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            padding: 7px 13px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(99, 102, 241, 0.10);
+
+            border:
+                1px solid
+                rgba(129, 140, 248, 0.18);
+
+            color: #a5b4fc;
+
+            font-size: 11px;
+
+            font-weight: 600;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .hero h1 {
+
+            color: white;
+
+            font-size: 43px;
+
+            line-height: 1.1;
+
+            letter-spacing: -1.3px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .gradient-text {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #60a5fa,
+                    #818cf8,
+                    #c084fc
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+        .hero p {
+
+            max-width: 650px;
+
+            margin: auto;
+
+            color: #94a3b8;
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =========================
+           MAIN
+        ========================= */
+
+        .container {
+
+            max-width: 1050px;
+
+            margin: auto;
+
+            padding: 0 25px 80px;
+
+        }
+
+
+        /* =========================
+           STATS
+        ========================= */
+
+        .stats {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 13px;
+
+            margin-bottom: 45px;
+
+        }
+
+
+        .stat-card {
+
+            padding: 21px;
+
+            border-radius: 14px;
+
+            text-align: center;
+
+            background:
+                rgba(15, 23, 42, 0.70);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.10);
+
+            transition: 0.25s;
+
+        }
+
+
+        .stat-card:hover {
+
+            transform: translateY(-4px);
+
+            border-color:
+                rgba(99, 102, 241, 0.35);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0, 0, 0, 0.22);
+
+        }
+
+
+        .stat-icon {
+
+            width: 38px;
+
+            height: 38px;
+
+            margin: 0 auto 11px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 10px;
+
+            color: #a5b4fc;
+
+            background:
+                rgba(99, 102, 241, 0.10);
+
+        }
+
+
+        .stat-card h2 {
+
+            color: white;
+
+            font-size: 21px;
+
+            margin-bottom: 4px;
+
+        }
+
+
+        .stat-card p {
+
+            color: #64748b;
+
+            font-size: 9px;
+
+        }
+
+
+        /* =========================
+           SECTION
+        ========================= */
+
+        .section {
+
+            margin-bottom: 45px;
+
+        }
+
+
+        .section-label {
+
+            color: #818cf8;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1.2px;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .section h2 {
+
+            color: white;
+
+            font-size: 25px;
+
+            margin-bottom: 13px;
+
+        }
+
+
+        .section-description {
+
+            color: #94a3b8;
+
+            font-size: 12px;
+
+            line-height: 1.8;
+
+            max-width: 720px;
+
+        }
+
+
+        /* =========================
+           STORY GRID
+        ========================= */
+
+        .story-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1.15fr 0.85fr;
+
+            gap: 18px;
+
+            margin-top: 22px;
+
+        }
+
+
+        .story-card {
+
+            padding: 25px;
+
+            border-radius: 16px;
+
+            background:
+                rgba(15, 23, 42, 0.72);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.10);
+
+        }
+
+
+        .story-card p {
+
+            color: #94a3b8;
+
+            font-size: 11px;
+
+            line-height: 1.85;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .story-card p:last-child {
+
+            margin-bottom: 0;
+
+        }
+
+
+        /* =========================
+           MISSION CARD
+        ========================= */
+
+        .mission-card {
+
+            padding: 25px;
+
+            border-radius: 16px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(79, 70, 229, 0.14),
+                    rgba(124, 58, 237, 0.08)
+                );
+
+            border:
+                1px solid
+                rgba(129, 140, 248, 0.17);
+
+        }
+
+
+        .mission-icon {
+
+            width: 43px;
+
+            height: 43px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 11px;
+
+            margin-bottom: 17px;
+
+            color: #c4b5fd;
+
+            background:
+                rgba(139, 92, 246, 0.13);
+
+        }
+
+
+        .mission-card h3 {
+
+            color: white;
+
+            font-size: 16px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .mission-card p {
+
+            color: #94a3b8;
+
+            font-size: 11px;
+
+            line-height: 1.75;
+
+        }
+
+
+        /* =========================
+           VALUES
+        ========================= */
+
+        .values {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 14px;
+
+            margin-top: 22px;
+
+        }
+
+
+        .value-card {
+
+            padding: 22px;
+
+            border-radius: 14px;
+
+            background:
+                rgba(15, 23, 42, 0.65);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.09);
+
+            transition: 0.25s;
+
+        }
+
+
+        .value-card:hover {
+
+            transform: translateY(-4px);
+
+            border-color:
+                rgba(99, 102, 241, 0.30);
+
+        }
+
+
+        .value-icon {
+
+            width: 40px;
+
+            height: 40px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 10px;
+
+            margin-bottom: 15px;
+
+            color: #a5b4fc;
+
+            background:
+                rgba(99, 102, 241, 0.10);
+
+        }
+
+
+        .value-card:nth-child(2)
+        .value-icon {
+
+            color: #67e8f9;
+
+            background:
+                rgba(6, 182, 212, 0.10);
+
+        }
+
+
+        .value-card:nth-child(3)
+        .value-icon {
+
+            color: #86efac;
+
+            background:
+                rgba(34, 197, 94, 0.10);
+
+        }
+
+
+        .value-card h3 {
+
+            color: #f8fafc;
+
+            font-size: 13px;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .value-card p {
+
+            color: #64748b;
+
+            font-size: 10px;
+
+            line-height: 1.65;
+
+        }
+
+
+        /* =========================
+           HOW IT WORKS
+        ========================= */
+
+        .steps {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 14px;
+
+            margin-top: 22px;
+
+        }
+
+
+        .step {
+
+            position: relative;
+
+            padding: 22px;
+
+            border-radius: 14px;
+
+            background:
+                rgba(15, 23, 42, 0.65);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.09);
+
+        }
+
+
+        .step-number {
+
+            width: 32px;
+
+            height: 32px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            margin-bottom: 14px;
+
+            color: white;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+        }
+
+
+        .step h3 {
+
+            color: white;
+
+            font-size: 13px;
+
+            margin-bottom: 7px;
+
+        }
+
+
+        .step p {
+
+            color: #64748b;
+
+            font-size: 10px;
+
+            line-height: 1.65;
+
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+
+            position: relative;
+
+            overflow: hidden;
+
+            text-align: center;
+
+            padding: 45px 25px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(79, 70, 229, 0.18),
+                    rgba(124, 58, 237, 0.12)
+                );
+
+            border:
+                1px solid
+                rgba(129, 140, 248, 0.18);
+
+        }
+
+
+        .cta::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+
+            height: 180px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(129, 140, 248, 0.08);
+
+            top: -100px;
+
+            right: -60px;
+
+        }
+
+
+        .cta h2 {
+
+            position: relative;
+
+            color: white;
+
+            font-size: 25px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .cta p {
+
+            position: relative;
+
+            max-width: 520px;
+
+            margin: auto;
+
+            color: #94a3b8;
+
+            font-size: 11px;
+
+            line-height: 1.7;
+
+        }
+
+
+        .cta-buttons {
+
+            position: relative;
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 10px;
+
+            margin-top: 20px;
+
+        }
+
+
+        .cta-btn {
+
+            padding: 10px 17px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            transition: 0.25s;
+
+        }
+
+
+        .primary-btn {
+
+            color: white;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+        }
+
+
+        .secondary-btn {
+
+            color: #a5b4fc;
+
+            border:
+                1px solid
+                rgba(129, 140, 248, 0.20);
+
+            background:
+                rgba(99, 102, 241, 0.08);
+
+        }
+
+
+        .cta-btn:hover {
+
+            transform: translateY(-2px);
+
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+
+            padding: 22px;
+
+            text-align: center;
+
+            color: #475569;
+
+            font-size: 9px;
+
+            border-top:
+                1px solid
+                rgba(148, 163, 184, 0.07);
+
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            .stats {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+
+            .story-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .values,
+
+            .steps {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .navbar {
+
+                padding: 0 20px;
+
+            }
+
+
+            .nav-links {
+
+                gap: 12px;
+
+            }
+
+
+            .nav-links a:not(.active):not(.login-btn) {
+
+                display: none;
+
+            }
+
+
+            .hero {
+
+                padding-top: 45px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: 32px;
+
+            }
+
+
+            .container {
+
+                padding-left: 15px;
+
+                padding-right: 15px;
+
+            }
+
+
+            .stats {
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+
+            .cta-buttons {
+
+                flex-direction: column;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+
+    <a href="index.html" class="logo">
+
+        <span class="logo-icon">
+
+            <i class="fas fa-bolt"></i>
+
+        </span>
+
+        EngineerJobs
+
+    </a>
+
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="jobs.html">
+            Jobs
+        </a>
+
+        <a href="categories.html">
+            Categories
+        </a>
+
+        <a href="companies.html">
+            Companies
+        </a>
+
+        <a
+            href="about.html"
+            class="active"
+        >
+            About
+        </a>
+
+        <a
+            href="login.html"
+            class="login-btn"
+        >
+            <i class="fas fa-user"></i>
+            Login
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+
+    <div class="hero-badge">
+
+        <i class="fas fa-circle-info"></i>
+
+        About EngineerJobs
+
+    </div>
+
+
+    <h1>
+
+        Connecting
+        <span class="gradient-text">
+            Engineers
+        </span>
+        With Opportunity
+
+    </h1>
+
+
+    <p>
+
+        EngineerJobs is a modern job platform designed
+        to help engineering students and professionals
+        discover relevant jobs, internships and career
+        opportunities in one place.
+
+    </p>
+
+
+</section>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main class="container">
+
+
+    <!-- =========================
+         STATS
+    ========================= -->
+
+    <section class="stats">
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fas fa-briefcase"></i>
+
+            </div>
+
+            <h2>
+                12.5K+
+            </h2>
+
+            <p>
+                Engineering Jobs
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fas fa-building"></i>
+
+            </div>
+
+            <h2>
+                3.2K+
+            </h2>
+
+            <p>
+                Companies
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fas fa-users"></i>
+
+            </div>
+
+            <h2>
+                50K+
+            </h2>
+
+            <p>
+                Engineers
+            </p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fas fa-chart-line"></i>
+
+            </div>
+
+            <h2>
+                40 LPA
+            </h2>
+
+            <p>
+                Highest Package
+            </p>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- =========================
+         OUR STORY
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+            Our Story
+        </div>
+
+
+        <h2>
+            Built For The Next Generation Of Engineers
+        </h2>
+
+
+        <p class="section-description">
+
+            Finding the right engineering opportunity
+            can be difficult when job information is
+            spread across many different platforms.
+            EngineerJobs brings these opportunities
+            together through a simple and focused
+            experience.
+
+        </p>
+
+
+        <div class="story-grid">
+
+
+            <div class="story-card">
+
+                <p>
+
+                    We created EngineerJobs with a simple
+                    idea: engineering students and
+                    professionals should spend less time
+                    searching for opportunities and more
+                    time preparing for their careers.
+
+                </p>
+
+
+                <p>
+
+                    The platform focuses on engineering
+                    roles across software development,
+                    artificial intelligence, data science,
+                    electronics, cloud, cybersecurity and
+                    core engineering.
+
+                </p>
+
+
+                <p>
+
+                    Our goal is to make career discovery
+                    easier, faster and more organized for
+                    every engineer.
+
+                </p>
+
+            </div>
+
+
+            <div class="mission-card">
+
+                <div class="mission-icon">
+
+                    <i class="fas fa-rocket"></i>
+
+                </div>
+
+
+                <h3>
+                    Our Mission
+                </h3>
+
+
+                <p>
+
+                    To connect talented engineers with
+                    meaningful career opportunities while
+                    helping companies discover the next
+                    generation of engineering talent.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         VALUES
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+            What We Believe
+        </div>
+
+
+        <h2>
+            Our Core Values
+        </h2>
+
+
+        <p class="section-description">
+
+            Everything we build is focused on making
+            the job search experience simpler and more
+            useful for engineers.
+
+        </p>
+
+
+        <div class="values">
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fas fa-bullseye"></i>
+
+                </div>
+
+
+                <h3>
+                    Relevance
+                </h3>
+
+
+                <p>
+
+                    Help users discover opportunities
+                    that match their skills, interests
+                    and engineering background.
+
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fas fa-bolt"></i>
+
+                </div>
+
+
+                <h3>
+                    Simplicity
+                </h3>
+
+
+                <p>
+
+                    Keep job discovery simple, organized
+                    and easy to navigate without
+                    unnecessary complexity.
+
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fas fa-handshake"></i>
+
+                </div>
+
+
+                <h3>
+                    Opportunity
+                </h3>
+
+
+                <p>
+
+                    Create better connections between
+                    engineering talent and organizations.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HOW IT WORKS
+    ========================= -->
+
+    <section class="section">
+
+
+        <div class="section-label">
+            Simple Process
+        </div>
+
+
+        <h2>
+            Find Your Next Opportunity
+        </h2>
+
+
+        <p class="section-description">
+
+            EngineerJobs makes it easy to move from
+            discovering an opportunity to applying for it.
+
+        </p>
+
+
+        <div class="steps">
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    01
+                </div>
+
+
+                <h3>
+                    Discover
+                </h3>
+
+
+                <p>
+
+                    Explore engineering jobs, companies
+                    and categories based on your interests.
+
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    02
+                </div>
+
+
+                <h3>
+                    Explore
+                </h3>
+
+
+                <p>
+
+                    Review job details, company information,
+                    skills and available opportunities.
+
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    03
+                </div>
+
+
+                <h3>
+                    Apply
+                </h3>
+
+
+                <p>
+
+                    Choose the right opportunity and take
+                    the next step toward your engineering career.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CTA
+    ========================= -->
+
+    <section class="cta">
+
+
+        <h2>
+            Ready To Build Your Future?
+        </h2>
+
+
+        <p>
+
+            Explore engineering opportunities and
+            discover companies looking for talented
+            engineers like you.
+
+        </p>
+
+
+        <div class="cta-buttons">
+
+
+            <a
+                href="jobs.html"
+                class="cta-btn primary-btn"
+            >
+
+                <i class="fas fa-search"></i>
+
+                Explore Jobs
+
+            </a>
+
+
+            <a
+                href="companies.html"
+                class="cta-btn secondary-btn"
+            >
+
+                <i class="fas fa-building"></i>
+
+                Explore Companies
+
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    © 2026 EngineerJobs.
+    Built for the next generation of engineers.
+
+</footer>
+
+
+</body>
+
+</html>

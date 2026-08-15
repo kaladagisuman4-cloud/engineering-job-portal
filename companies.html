@@ -1,0 +1,2070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Companies - EngineerJobs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            color: #e2e8f0;
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at 10% 10%,
+                    rgba(79, 70, 229, 0.20),
+                    transparent 30%
+                ),
+                radial-gradient(
+                    circle at 90% 85%,
+                    rgba(124, 58, 237, 0.18),
+                    transparent 30%
+                ),
+                linear-gradient(
+                    135deg,
+                    #070b18,
+                    #0f172a 55%,
+                    #11152b
+                );
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        .navbar {
+            height: 70px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 5%;
+
+            background: rgba(7, 11, 24, 0.80);
+
+            border-bottom:
+                1px solid rgba(148, 163, 184, 0.08);
+
+            backdrop-filter: blur(18px);
+
+            position: sticky;
+            top: 0;
+
+            z-index: 100;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+
+            gap: 9px;
+
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 20px;
+
+            font-weight: 800;
+        }
+
+        .logo-icon {
+            width: 34px;
+            height: 34px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 9px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4f46e5,
+                    #8b5cf6
+                );
+
+            box-shadow:
+                0 7px 20px rgba(79, 70, 229, 0.28);
+        }
+
+        .nav-links {
+            display: flex;
+
+            align-items: center;
+
+            gap: 27px;
+        }
+
+        .nav-links a {
+            color: #94a3b8;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            font-weight: 500;
+
+            transition: 0.25s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #a5b4fc;
+        }
+
+        .login-btn {
+            padding: 9px 16px;
+
+            border-radius: 8px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                ) !important;
+
+            color: white !important;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            max-width: 1050px;
+
+            margin: auto;
+
+            padding: 55px 25px 30px;
+
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 7px;
+
+            padding: 7px 13px;
+
+            border-radius: 30px;
+
+            background:
+                rgba(99, 102, 241, 0.10);
+
+            border:
+                1px solid rgba(129, 140, 248, 0.18);
+
+            color: #a5b4fc;
+
+            font-size: 11px;
+
+            font-weight: 600;
+
+            margin-bottom: 16px;
+        }
+
+        .hero h1 {
+            color: white;
+
+            font-size: 40px;
+
+            line-height: 1.1;
+
+            letter-spacing: -1px;
+
+            margin-bottom: 12px;
+        }
+
+        .gradient-text {
+            background:
+                linear-gradient(
+                    90deg,
+                    #60a5fa,
+                    #818cf8,
+                    #c084fc
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            max-width: 590px;
+
+            margin: auto;
+
+            color: #94a3b8;
+
+            font-size: 13px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================
+           SEARCH AREA
+        ========================= */
+
+        .search-wrapper {
+            max-width: 950px;
+
+            margin: 5px auto 38px;
+
+            padding: 0 20px;
+        }
+
+        .search-box {
+            display: grid;
+
+            grid-template-columns:
+                1.5fr 1fr 0.8fr auto;
+
+            gap: 8px;
+
+            padding: 10px;
+
+            border-radius: 15px;
+
+            background:
+                rgba(15, 23, 42, 0.78);
+
+            border:
+                1px solid rgba(148, 163, 184, 0.12);
+
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.25);
+        }
+
+        .search-field {
+            height: 45px;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 9px;
+
+            padding: 0 13px;
+
+            border-radius: 9px;
+
+            background:
+                rgba(2, 6, 23, 0.45);
+
+            border:
+                1px solid #253044;
+        }
+
+        .search-field i {
+            color: #64748b;
+
+            font-size: 13px;
+        }
+
+        .search-field input,
+        .search-field select {
+            width: 100%;
+
+            border: none;
+
+            outline: none;
+
+            background: transparent;
+
+            color: #cbd5e1;
+
+            font-family: inherit;
+
+            font-size: 11px;
+        }
+
+        .search-field input::placeholder {
+            color: #64748b;
+        }
+
+        .search-field select option {
+            background: #0f172a;
+        }
+
+        .search-btn {
+            height: 45px;
+
+            padding: 0 20px;
+
+            border: none;
+
+            border-radius: 9px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            font-family: inherit;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: 0.25s;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-1px);
+
+            box-shadow:
+                0 10px 25px
+                rgba(79, 70, 229, 0.28);
+        }
+
+
+        /* =========================
+           CONTENT
+        ========================= */
+
+        .content {
+            max-width: 1050px;
+
+            margin: auto;
+
+            padding: 0 25px 70px;
+        }
+
+        .section-heading {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            margin-bottom: 17px;
+        }
+
+        .section-heading h2 {
+            color: white;
+
+            font-size: 18px;
+        }
+
+        .section-heading span {
+            color: #64748b;
+
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           COMPANY GRID
+        ========================= */
+
+        .companies {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 15px;
+        }
+
+
+        /* =========================
+           COMPANY CARD
+        ========================= */
+
+        .company-card {
+            position: relative;
+
+            padding: 20px;
+
+            border-radius: 16px;
+
+            background:
+                rgba(15, 23, 42, 0.72);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.10);
+
+            overflow: hidden;
+
+            transition:
+                transform 0.25s,
+                border-color 0.25s,
+                box-shadow 0.25s;
+        }
+
+        .company-card::before {
+            content: "";
+
+            position: absolute;
+
+            width: 110px;
+            height: 110px;
+
+            right: -50px;
+            top: -50px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(99, 102, 241, 0.07);
+        }
+
+        .company-card:hover {
+            transform: translateY(-5px);
+
+            border-color:
+                rgba(99, 102, 241, 0.42);
+
+            box-shadow:
+                0 20px 45px
+                rgba(0, 0, 0, 0.28);
+        }
+
+
+        /* =========================
+           CARD TOP
+        ========================= */
+
+        .company-top {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: flex-start;
+
+            margin-bottom: 17px;
+        }
+
+        .company-logo {
+            width: 52px;
+            height: 52px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 13px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(79, 70, 229, 0.18),
+                    rgba(124, 58, 237, 0.18)
+                );
+
+            border:
+                1px solid
+                rgba(129, 140, 248, 0.18);
+
+            color: #a5b4fc;
+
+            font-size: 20px;
+
+            box-shadow:
+                0 8px 20px
+                rgba(79, 70, 229, 0.10);
+        }
+
+
+        /* Different logo colors */
+
+        .company-card:nth-child(2)
+        .company-logo {
+            color: #67e8f9;
+
+            background:
+                rgba(6, 182, 212, 0.10);
+        }
+
+        .company-card:nth-child(3)
+        .company-logo {
+            color: #86efac;
+
+            background:
+                rgba(34, 197, 94, 0.10);
+        }
+
+        .company-card:nth-child(4)
+        .company-logo {
+            color: #fcd34d;
+
+            background:
+                rgba(234, 179, 8, 0.10);
+        }
+
+        .company-card:nth-child(5)
+        .company-logo {
+            color: #f9a8d4;
+
+            background:
+                rgba(236, 72, 153, 0.10);
+        }
+
+        .company-card:nth-child(6)
+        .company-logo {
+            color: #93c5fd;
+
+            background:
+                rgba(59, 130, 246, 0.10);
+        }
+
+
+        /* =========================
+           SAVE BUTTON
+        ========================= */
+
+        .save-btn {
+            width: 31px;
+            height: 31px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 8px;
+
+            border:
+                1px solid #334155;
+
+            background:
+                rgba(30, 41, 59, 0.45);
+
+            color: #64748b;
+
+            cursor: pointer;
+
+            transition: 0.25s;
+        }
+
+        .save-btn:hover,
+        .save-btn.saved {
+            color: #f472b6;
+
+            border-color:
+                rgba(244, 114, 182, 0.35);
+
+            background:
+                rgba(244, 114, 182, 0.08);
+        }
+
+
+        /* =========================
+           COMPANY NAME
+        ========================= */
+
+        .company-name {
+            color: white;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            margin-bottom: 6px;
+        }
+
+        .industry {
+            color: #818cf8;
+
+            font-size: 10px;
+
+            font-weight: 600;
+
+            margin-bottom: 11px;
+        }
+
+        .company-description {
+            color: #64748b;
+
+            font-size: 10px;
+
+            line-height: 1.6;
+
+            margin-bottom: 15px;
+
+            min-height: 32px;
+        }
+
+
+        /* =========================
+           COMPANY INFO
+        ========================= */
+
+        .company-info {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 11px;
+
+            padding-top: 13px;
+
+            border-top:
+                1px solid
+                rgba(148, 163, 184, 0.08);
+
+            margin-bottom: 15px;
+        }
+
+        .info-item {
+            display: flex;
+
+            align-items: center;
+
+            gap: 5px;
+
+            color: #64748b;
+
+            font-size: 9px;
+        }
+
+        .info-item i {
+            color: #818cf8;
+        }
+
+
+        /* =========================
+           RATING
+        ========================= */
+
+        .rating {
+            display: flex;
+
+            align-items: center;
+
+            gap: 5px;
+
+            margin-bottom: 15px;
+        }
+
+        .stars {
+            color: #fbbf24;
+
+            font-size: 9px;
+        }
+
+        .rating-number {
+            color: #cbd5e1;
+
+            font-size: 9px;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           BUTTON
+        ========================= */
+
+        .view-jobs {
+            width: 100%;
+
+            height: 37px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 7px;
+
+            border-radius: 8px;
+
+            background:
+                rgba(99, 102, 241, 0.09);
+
+            border:
+                1px solid
+                rgba(99, 102, 241, 0.14);
+
+            color: #a5b4fc;
+
+            text-decoration: none;
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            transition: 0.25s;
+        }
+
+        .view-jobs:hover {
+            background:
+                linear-gradient(
+                    90deg,
+                    #4f46e5,
+                    #7c3aed
+                );
+
+            color: white;
+
+            border-color: transparent;
+        }
+
+
+        /* =========================
+           FEATURED SECTION
+        ========================= */
+
+        .featured {
+            margin-top: 40px;
+        }
+
+        .featured-box {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 12px;
+        }
+
+        .featured-item {
+            display: flex;
+
+            align-items: center;
+
+            gap: 11px;
+
+            padding: 13px;
+
+            border-radius: 10px;
+
+            background:
+                rgba(15, 23, 42, 0.60);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.08);
+        }
+
+        .featured-icon {
+            width: 34px;
+            height: 34px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 8px;
+
+            background:
+                rgba(99, 102, 241, 0.10);
+
+            color: #a5b4fc;
+
+            font-size: 13px;
+        }
+
+        .featured-text strong {
+            display: block;
+
+            color: #cbd5e1;
+
+            font-size: 10px;
+
+            margin-bottom: 3px;
+        }
+
+        .featured-text span {
+            color: #64748b;
+
+            font-size: 9px;
+        }
+
+
+        /* =========================
+           EMPTY
+        ========================= */
+
+        .empty {
+            grid-column: 1 / -1;
+
+            text-align: center;
+
+            padding: 60px 20px;
+
+            border-radius: 15px;
+
+            background:
+                rgba(15, 23, 42, 0.55);
+
+            border:
+                1px solid
+                rgba(148, 163, 184, 0.08);
+        }
+
+        .empty i {
+            font-size: 32px;
+
+            color: #475569;
+
+            margin-bottom: 12px;
+        }
+
+        .empty h3 {
+            color: #cbd5e1;
+
+            font-size: 15px;
+
+            margin-bottom: 5px;
+        }
+
+        .empty p {
+            color: #64748b;
+
+            font-size: 10px;
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 950px) {
+
+            .companies {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .search-box {
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+            .search-btn {
+                width: 100%;
+            }
+
+            .featured-box {
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 0 20px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a:not(.active):not(.login-btn) {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 40px;
+            }
+
+            .hero h1 {
+                font-size: 31px;
+            }
+
+            .content {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .companies {
+                grid-template-columns: 1fr;
+            }
+
+            .search-box {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-box {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+
+        <span class="logo-icon">
+
+            <i class="fas fa-bolt"></i>
+
+        </span>
+
+        EngineerJobs
+
+    </a>
+
+
+    <nav class="nav-links">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="jobs.html">
+            Jobs
+        </a>
+
+        <a href="categories.html">
+            Categories
+        </a>
+
+        <a
+            href="companies.html"
+            class="active"
+        >
+            Companies
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a
+            href="login.html"
+            class="login-btn"
+        >
+            <i class="fas fa-user"></i>
+            Login
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-badge">
+
+        <i class="fas fa-building"></i>
+
+        Top Engineering Companies
+
+    </div>
+
+
+    <h1>
+
+        Explore
+        <span class="gradient-text">
+            Great Companies
+        </span>
+
+    </h1>
+
+
+    <p>
+
+        Discover leading technology and engineering
+        companies, explore their culture, and find
+        your next career opportunity.
+
+    </p>
+
+</section>
+
+
+<!-- =========================
+     SEARCH
+========================= -->
+
+<div class="search-wrapper">
+
+    <div class="search-box">
+
+
+        <div class="search-field">
+
+            <i class="fas fa-search"></i>
+
+            <input
+                type="text"
+                id="companySearch"
+                placeholder="Search company or industry"
+            >
+
+        </div>
+
+
+        <div class="search-field">
+
+            <i class="fas fa-location-dot"></i>
+
+            <input
+                type="text"
+                id="locationSearch"
+                placeholder="Location"
+            >
+
+        </div>
+
+
+        <div class="search-field">
+
+            <i class="fas fa-industry"></i>
+
+            <select id="industryFilter">
+
+                <option value="">
+                    All Industries
+                </option>
+
+                <option value="Technology">
+                    Technology
+                </option>
+
+                <option value="Software">
+                    Software
+                </option>
+
+                <option value="Automotive">
+                    Automotive
+                </option>
+
+                <option value="Finance">
+                    Finance
+                </option>
+
+                <option value="Consulting">
+                    Consulting
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button
+            class="search-btn"
+            onclick="searchCompanies()"
+        >
+
+            <i class="fas fa-search"></i>
+
+            Search
+
+        </button>
+
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     COMPANY CONTENT
+========================= -->
+
+<main class="content">
+
+
+    <div class="section-heading">
+
+        <h2>
+            Featured Companies
+        </h2>
+
+        <span id="companyCount">
+            6 companies
+        </span>
+
+    </div>
+
+
+    <div
+        class="companies"
+        id="companies"
+    >
+
+
+        <!-- =================
+             COMPANY 1
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="TechNova Solutions"
+            data-industry="Technology"
+            data-location="Bangalore"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-cube"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                    title="Save company"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                TechNova Solutions
+            </h3>
+
+
+            <div class="industry">
+                Technology & Software
+            </div>
+
+
+            <p class="company-description">
+
+                Building modern digital products,
+                cloud solutions and enterprise
+                technology platforms.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.8
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Bangalore
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    5K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    120 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- =================
+             COMPANY 2
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="Innovate Labs"
+            data-industry="Software"
+            data-location="Hyderabad"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-lightbulb"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                Innovate Labs
+            </h3>
+
+
+            <div class="industry">
+                Software Development
+            </div>
+
+
+            <p class="company-description">
+
+                Creating next-generation software
+                products with talented engineering
+                teams.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.7
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Hyderabad
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    3K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    85 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- =================
+             COMPANY 3
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="GreenTech Systems"
+            data-industry="Technology"
+            data-location="Pune"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-leaf"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                GreenTech Systems
+            </h3>
+
+
+            <div class="industry">
+                Technology & Energy
+            </div>
+
+
+            <p class="company-description">
+
+                Developing sustainable technology
+                solutions for a smarter and greener
+                future.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.6
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Pune
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    2K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    64 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- =================
+             COMPANY 4
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="AutoDrive Engineering"
+            data-industry="Automotive"
+            data-location="Chennai"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-car"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                AutoDrive Engineering
+            </h3>
+
+
+            <div class="industry">
+                Automotive Engineering
+            </div>
+
+
+            <p class="company-description">
+
+                Engineering innovative mobility
+                solutions and advanced automotive
+                technologies.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.5
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Chennai
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    8K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    145 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- =================
+             COMPANY 5
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="FinCore Technologies"
+            data-industry="Finance"
+            data-location="Mumbai"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-chart-pie"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                FinCore Technologies
+            </h3>
+
+
+            <div class="industry">
+                FinTech & Banking
+            </div>
+
+
+            <p class="company-description">
+
+                Combining finance and technology
+                to build secure digital financial
+                products.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.7
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    Mumbai
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    4K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    96 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- =================
+             COMPANY 6
+        ================= -->
+
+        <article
+            class="company-card"
+            data-name="CloudSphere Technologies"
+            data-industry="Technology"
+            data-location="Delhi"
+        >
+
+            <div class="company-top">
+
+                <div class="company-logo">
+
+                    <i class="fas fa-cloud"></i>
+
+                </div>
+
+
+                <button
+                    class="save-btn"
+                    onclick="saveCompany(this)"
+                >
+
+                    <i class="far fa-heart"></i>
+
+                </button>
+
+            </div>
+
+
+            <h3 class="company-name">
+                CloudSphere Technologies
+            </h3>
+
+
+            <div class="industry">
+                Cloud & DevOps
+            </div>
+
+
+            <p class="company-description">
+
+                Helping businesses scale with
+                cloud infrastructure, DevOps and
+                modern platforms.
+
+            </p>
+
+
+            <div class="rating">
+
+                <span class="stars">
+                    ★★★★★
+                </span>
+
+                <span class="rating-number">
+                    4.8
+                </span>
+
+            </div>
+
+
+            <div class="company-info">
+
+                <div class="info-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    New Delhi
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-users"></i>
+
+                    6K+ Employees
+
+                </div>
+
+                <div class="info-item">
+
+                    <i class="fas fa-briefcase"></i>
+
+                    110 Jobs
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="jobs.html"
+                class="view-jobs"
+            >
+
+                View Open Jobs
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+    </div>
+
+
+    <!-- =========================
+         WHY COMPANIES
+    ========================= -->
+
+    <section class="featured">
+
+        <div class="section-heading">
+
+            <h2>
+                Why Explore Companies?
+            </h2>
+
+            <span>
+                Find the right workplace
+            </span>
+
+        </div>
+
+
+        <div class="featured-box">
+
+
+            <div class="featured-item">
+
+                <div class="featured-icon">
+
+                    <i class="fas fa-star"></i>
+
+                </div>
+
+                <div class="featured-text">
+
+                    <strong>
+                        Top Rated
+                    </strong>
+
+                    <span>
+                        Discover highly rated employers
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="featured-item">
+
+                <div class="featured-icon">
+
+                    <i class="fas fa-briefcase"></i>
+
+                </div>
+
+                <div class="featured-text">
+
+                    <strong>
+                        Latest Jobs
+                    </strong>
+
+                    <span>
+                        Find current engineering openings
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="featured-item">
+
+                <div class="featured-icon">
+
+                    <i class="fas fa-users"></i>
+
+                </div>
+
+                <div class="featured-text">
+
+                    <strong>
+                        Great Teams
+                    </strong>
+
+                    <span>
+                        Explore growing engineering teams
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<script>
+
+    /* =========================
+       SEARCH COMPANIES
+    ========================= */
+
+    function searchCompanies() {
+
+        const search =
+            document
+                .getElementById("companySearch")
+                .value
+                .toLowerCase()
+                .trim();
+
+        const location =
+            document
+                .getElementById("locationSearch")
+                .value
+                .toLowerCase()
+                .trim();
+
+        const industry =
+            document
+                .getElementById("industryFilter")
+                .value
+                .toLowerCase()
+                .trim();
+
+
+        const cards =
+            document.querySelectorAll(
+                ".company-card"
+            );
+
+
+        let visible = 0;
+
+
+        cards.forEach(card => {
+
+            const name =
+                card
+                    .dataset
+                    .name
+                    .toLowerCase();
+
+            const cardIndustry =
+                card
+                    .dataset
+                    .industry
+                    .toLowerCase();
+
+            const cardLocation =
+                card
+                    .dataset
+                    .location
+                    .toLowerCase();
+
+
+            const matchesSearch =
+                !search ||
+                name.includes(search) ||
+                cardIndustry.includes(search);
+
+
+            const matchesLocation =
+                !location ||
+                cardLocation.includes(location);
+
+
+            const matchesIndustry =
+                !industry ||
+                cardIndustry === industry;
+
+
+            if (
+                matchesSearch &&
+                matchesLocation &&
+                matchesIndustry
+            ) {
+
+                card.style.display = "";
+
+                visible++;
+
+            } else {
+
+                card.style.display = "none";
+
+            }
+
+        });
+
+
+        document
+            .getElementById("companyCount")
+            .textContent =
+            visible + " companies";
+
+    }
+
+
+    /* =========================
+       SAVE COMPANY
+    ========================= */
+
+    function saveCompany(button) {
+
+        button.classList.toggle("saved");
+
+
+        const icon =
+            button.querySelector("i");
+
+
+        if (
+            button.classList.contains("saved")
+        ) {
+
+            icon.classList.remove("far");
+
+            icon.classList.add("fas");
+
+        } else {
+
+            icon.classList.remove("fas");
+
+            icon.classList.add("far");
+
+        }
+
+    }
+
+
+    /* =========================
+       ENTER KEY SEARCH
+    ========================= */
+
+    document
+        .getElementById("companySearch")
+        .addEventListener(
+            "keydown",
+            function(event) {
+
+                if (event.key === "Enter") {
+
+                    searchCompanies();
+
+                }
+
+            }
+        );
+
+
+    document
+        .getElementById("locationSearch")
+        .addEventListener(
+            "keydown",
+            function(event) {
+
+                if (event.key === "Enter") {
+
+                    searchCompanies();
+
+                }
+
+            }
+        );
+
+</script>
+
+
+</body>
+</html>
